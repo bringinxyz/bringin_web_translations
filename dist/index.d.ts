@@ -11,6 +11,9 @@ export declare const defaultLocale: "en"
 export declare const locales: readonly Locale[]
 export declare const pseudoLocale: PseudoLocale
 export declare function isLocale(value: unknown): value is Locale
-export declare function loadMessages(
-  locale: Locale | PseudoLocale,
-): Promise<{ readonly [K in MessageKey]: string }>
+/**
+ * Typed as `Messages` (the English literals) for every locale, which is what
+ * next-intl's `AppConfig` expects. Only the keys and placeholders are
+ * guaranteed to match English — the text itself is the requested language's.
+ */
+export declare function loadMessages(locale: Locale | PseudoLocale): Promise<Messages>
