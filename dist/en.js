@@ -20,6 +20,8 @@ const messages = Object.freeze({
   "settings_language_subtitle": "Choose the language Bringin uses on the web. Amounts keep the same format in every language.",
   "settings_language_option_pseudo": "Test language (development only)",
   "settings_language_error_save": "We couldn’t change the language. Please try again.",
+  "auth_layout_title": "Banking meets Bitcoin, for you",
+  "auth_layout_subtitle": "A Euro IBAN, your own Lightning address, and self-custody Bitcoin, in one app.",
   "common_action_log_out": "Log out",
   "common_status_logging_out": "Logging out…",
   "login_meta_title": "Login",

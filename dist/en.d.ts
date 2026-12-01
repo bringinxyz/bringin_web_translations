@@ -20,6 +20,8 @@ declare const messages: {
   readonly "settings_language_subtitle": "Choose the language Bringin uses on the web. Amounts keep the same format in every language."
   readonly "settings_language_option_pseudo": "Test language (development only)"
   readonly "settings_language_error_save": "We couldn’t change the language. Please try again."
+  readonly "auth_layout_title": "Banking meets Bitcoin, for you"
+  readonly "auth_layout_subtitle": "A Euro IBAN, your own Lightning address, and self-custody Bitcoin, in one app."
   readonly "common_action_log_out": "Log out"
   readonly "common_status_logging_out": "Logging out…"
   readonly "login_meta_title": "Login"
