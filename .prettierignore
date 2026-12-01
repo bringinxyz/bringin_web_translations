@@ -1,0 +1,5 @@
+# Generated, and the .arb files are formatted by hand (diff-friendly for translators).
+dist/
+messages/
+test/fixtures/
+package-lock.json

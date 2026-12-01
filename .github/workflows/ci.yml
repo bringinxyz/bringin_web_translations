@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Validates every .arb file, writes a per-language completeness table to
+      # the job summary, and fails if dist/ is stale. dist/ IS the shipped
+      # artifact: the web app installs this package by git commit and never
+      # runs the build, so a stale dist/ would ship old text with no error.
+      - name: Check translations
+        run: npm run check
+
+      - run: npm test
+
+      - run: npm run typecheck
+
+      - run: npm run format:check

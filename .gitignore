@@ -1,0 +1,7 @@
+# dist/ is intentionally NOT ignored. It is the shipped artifact: the web app
+# installs this package by git commit and never runs the build.
+node_modules/
+.DS_Store
+*.log
+.idea/
+.vscode/
