@@ -175,3 +175,19 @@ inside messages.
 
 English becomes public the moment it is merged. Don't merge text that reveals a feature
 before it launches.
+
+## How pull requests are reviewed
+
+Every pull request needs:
+
+- a green CI run, and
+- **two approvals** from Bringin's reviewers: our engineers and our support team, who hear
+  from users every day and know the words they use.
+
+**Everyone can review.** If you speak the language of an open pull request, read it and
+leave comments or suggestions — especially native speakers. Your review doesn't count
+towards the two approvals, but reviewers read it, and it's often what catches a wrong
+word.
+
+English (`messages/en.arb`) is written by Bringin. Please don't change it in a translation
+pull request; open an issue if an English string is unclear or wrong.
