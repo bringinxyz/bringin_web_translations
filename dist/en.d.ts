@@ -24,6 +24,7 @@ declare const messages: {
   readonly "auth_layout_subtitle": "A Euro IBAN, your own Lightning address, and self-custody Bitcoin, in one app."
   readonly "common_action_log_out": "Log out"
   readonly "common_status_logging_out": "Logging out…"
+  readonly "common_label_optional": "(optional)"
   readonly "login_meta_title": "Login"
   readonly "login_error_email_required": "Enter your email."
   readonly "login_error_password_required": "Enter your password."
