@@ -9,7 +9,17 @@ const messages = Object.freeze({
   "common_action_save": "Save",
   "common_action_try_again": "Try again",
   "common_status_copied": "Copied",
-  "common_error_generic": "Something went wrong. Please try again."
+  "common_error_generic": "Something went wrong. Please try again.",
+  "nav_home": "Home",
+  "nav_transactions": "Transactions",
+  "nav_connect": "Connect",
+  "nav_cards": "Cards",
+  "nav_settings": "Settings",
+  "nav_integrations": "Integrations",
+  "settings_language_title": "Language",
+  "settings_language_subtitle": "Choose the language Bringin uses on the web. Amounts keep the same format in every language.",
+  "settings_language_option_pseudo": "Test language (development only)",
+  "settings_language_error_save": "We couldn’t change the language. Please try again."
 })
 
 export default messages

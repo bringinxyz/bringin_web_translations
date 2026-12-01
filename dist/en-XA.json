@@ -8,5 +8,15 @@
   "common_action_save": "[Šåṽé ··]",
   "common_action_try_again": "[Ţŕý åĝåîñ ····]",
   "common_status_copied": "[Çöþîéð ···]",
-  "common_error_generic": "[Šöɱéţĥîñĝ ŵéñţ ŵŕöñĝ. Þļéåšé ţŕý åĝåîñ. ··············]"
+  "common_error_generic": "[Šöɱéţĥîñĝ ŵéñţ ŵŕöñĝ. Þļéåšé ţŕý åĝåîñ. ··············]",
+  "nav_home": "[Ĥöɱé ··]",
+  "nav_transactions": "[Ţŕåñšåçţîöñš ·····]",
+  "nav_connect": "[Çöññéçţ ···]",
+  "nav_cards": "[Çåŕðš ··]",
+  "nav_settings": "[Šéţţîñĝš ···]",
+  "nav_integrations": "[Îñţéĝŕåţîöñš ·····]",
+  "settings_language_title": "[Ļåñĝûåĝé ···]",
+  "settings_language_subtitle": "[Çĥööšé ţĥé ļåñĝûåĝé Ɓŕîñĝîñ ûšéš öñ ţĥé ŵéƀ. Åɱöûñţš ķééþ ţĥé šåɱé ƒöŕɱåţ îñ éṽéŕý ļåñĝûåĝé. ·································]",
+  "settings_language_option_pseudo": "[Ţéšţ ļåñĝûåĝé (ðéṽéļöþɱéñţ öñļý) ············]",
+  "settings_language_error_save": "[Ŵé çöûļðñ’ţ çĥåñĝé ţĥé ļåñĝûåĝé. Þļéåšé ţŕý åĝåîñ. ··················]"
 }

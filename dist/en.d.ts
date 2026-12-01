@@ -10,6 +10,16 @@ declare const messages: {
   readonly "common_action_try_again": "Try again"
   readonly "common_status_copied": "Copied"
   readonly "common_error_generic": "Something went wrong. Please try again."
+  readonly "nav_home": "Home"
+  readonly "nav_transactions": "Transactions"
+  readonly "nav_connect": "Connect"
+  readonly "nav_cards": "Cards"
+  readonly "nav_settings": "Settings"
+  readonly "nav_integrations": "Integrations"
+  readonly "settings_language_title": "Language"
+  readonly "settings_language_subtitle": "Choose the language Bringin uses on the web. Amounts keep the same format in every language."
+  readonly "settings_language_option_pseudo": "Test language (development only)"
+  readonly "settings_language_error_save": "We couldn’t change the language. Please try again."
 }
 
 export default messages
