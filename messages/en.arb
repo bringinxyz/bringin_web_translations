@@ -266,14 +266,14 @@
   "choose_account_loading": "Loading your accounts…",
   "choose_account_type_personal": "Personal account",
   "choose_account_type_business": "Business account",
-  "claim_username_meta_title": "Claim your username · Bringin",
+  "claim_username_meta_title": "Claim your username",
   "claim_username_message": "Your account is verified. This is the last step before your balance.",
   "provisioning_meta_title": "Setting up your account",
   "provisioning_title": "Setting up your account…",
   "provisioning_status_label": "Account provisioning",
   "provisioning_message_personal": "Your identity is verified. We’re setting up your account now and will continue automatically when it’s ready.",
   "provisioning_message_business": "Your business is approved. We’re creating your wallets now and will continue automatically when they’re ready.",
-  "kyb_verify_meta_title": "Verify your identity · Bringin",
+  "kyb_verify_meta_title": "Verify your identity",
   "kyb_verify_loading_title": "One moment…",
   "kyb_verify_loading_message": "We’re preparing your verification.",
   "kyb_verify_expired_title": "This link has expired",
@@ -1385,5 +1385,1445 @@
   "phone_change_rate_limited_body": "You’ve started this too many times today. Please try again tomorrow.",
   "phone_change_error_widget": "The verification widget ran into a problem. Please try again.",
   "phone_change_error_start": "Could not start identity verification. Please try again.",
-  "phone_change_error_number_required": "Enter your new phone number to continue."
+  "phone_change_error_number_required": "Enter your new phone number to continue.",
+  "dashboard_meta_title": "Home",
+  "dashboard_loading_label": "Loading dashboard",
+  "dashboard_greeting_morning_message": "Good morning",
+  "dashboard_greeting_morning_named_message": "Good morning, {name}",
+  "@dashboard_greeting_morning_named_message": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "name"
+      }
+    }
+  },
+  "dashboard_greeting_afternoon_message": "Good afternoon",
+  "dashboard_greeting_afternoon_named_message": "Good afternoon, {name}",
+  "@dashboard_greeting_afternoon_named_message": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "name"
+      }
+    }
+  },
+  "dashboard_greeting_evening_message": "Good evening",
+  "dashboard_greeting_evening_named_message": "Good evening, {name}",
+  "@dashboard_greeting_evening_named_message": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "name"
+      }
+    }
+  },
+  "dashboard_range_1d_label": "1D",
+  "dashboard_range_7d_label": "7D",
+  "dashboard_range_30d_label": "30D",
+  "dashboard_range_90d_label": "90D",
+  "dashboard_range_all_label": "ALL",
+  "dashboard_verify_to_view": "Verify to view",
+  "dashboard_coming_soon": "Coming soon",
+  "dashboard_wallet_set_up": "Set up",
+  "dashboard_wallet_contact_support": "Contact support",
+  "dashboard_wallet_finish_setup": "Finish setup",
+  "dashboard_loading_bitcoin_balance": "Loading Bitcoin balance",
+  "dashboard_loading_lightning_balance": "Loading Lightning balance",
+  "dashboard_loading_euro_balance": "Loading Euro balance",
+  "dashboard_loading_outgoing_total": "Loading outgoing total",
+  "dashboard_loading_outgoing_count": "Loading outgoing count",
+  "dashboard_loading_incoming_total": "Loading incoming total",
+  "dashboard_loading_incoming_count": "Loading incoming count",
+  "dashboard_loading_bitcoin_price": "Loading Bitcoin price",
+  "dashboard_loading_bringin_balance": "Loading Bringin balance",
+  "dashboard_loading_balance_approx": "Loading balance approximate value",
+  "dashboard_account_bitcoin_name": "Bitcoin",
+  "dashboard_account_euro_name": "Euro",
+  "dashboard_account_lightning_name": "Lightning",
+  "dashboard_account_usdc_name": "USDC",
+  "dashboard_account_card_balance_name": "Card balance",
+  "dashboard_address_label": "Address:",
+  "dashboard_iban_label": "IBAN:",
+  "dashboard_copy_bitcoin_address": "Copy Bitcoin address",
+  "dashboard_copy_iban": "Copy IBAN",
+  "dashboard_copy_lightning_address": "Copy Lightning address",
+  "dashboard_finance_outgoing_label": "Outgoing this month",
+  "dashboard_finance_incoming_label": "Incoming this month",
+  "dashboard_transaction_count_message": "{count, plural, =1{1 transaction} other{# transactions}}",
+  "@dashboard_transaction_count_message": {
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "example": "3"
+      }
+    }
+  },
+  "dashboard_chart_title": "Bitcoin price",
+  "dashboard_chart_sample_note": "Sample data — live price pending",
+  "dashboard_chart_error_load": "Could not load the price chart.",
+  "dashboard_chart_last_price": "Last available price",
+  "dashboard_chart_range_label": "Bitcoin price time range",
+  "dashboard_action_add": "Add",
+  "dashboard_action_send": "Send",
+  "dashboard_action_buy_to_wallets": "Buy to wallets",
+  "dashboard_action_sell_to_banks": "Sell to banks",
+  "dashboard_action_retry": "Retry",
+  "dashboard_balance_label": "Bringin balance",
+  "dashboard_balance_caption": "Total balance from all wallets & accounts.",
+  "dashboard_balance_stale": "This balance may be out of date.",
+  "dashboard_balance_unavailable": "We couldn't load your balance.",
+  "dashboard_transactions_title": "All transactions",
+  "dashboard_transactions_action_view_all": "View all ›",
+  "dashboard_finances_title": "Finances",
+  "dashboard_sandbox_action_add_test_money": "Add {amount} test money",
+  "@dashboard_sandbox_action_add_test_money": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "amount"
+      }
+    }
+  },
+  "dashboard_sandbox_tools_label": "Sandbox tools",
+  "dashboard_sandbox_badge_label": "Sandbox",
+  "dashboard_sandbox_added_message": "{amount} is on its way. Your Euro balance updates in a few seconds.",
+  "@dashboard_sandbox_added_message": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "amount"
+      }
+    }
+  },
+  "dashboard_sandbox_hint": "Credits your Euro account through the Striga simulator. Only in sandbox.",
+  "not_found_title": "Page not found",
+  "not_found_message": "The page you are looking for does not exist.",
+  "not_found_action_back_to_dashboard": "Back to dashboard",
+  "app_error_title": "Something went wrong!",
+  "app_error_message": "The page failed to load. Try again, and contact support if it keeps happening.",
+  "app_loading_label": "Loading page",
+  "coming_soon_label": "Coming soon",
+  "auto_swap_enable_error_passkey_start": "We couldn't start passkey verification. Close this window and try again.",
+  "auto_swap_enable_error_passkey_unfinished": "Passkey verification didn't finish. Please try again.",
+  "auto_swap_enable_asset_bitcoin": "Bitcoin",
+  "auto_swap_enable_asset_usdc": "USDC",
+  "auto_swap_enable_asset_either": "Bitcoin or USDC",
+  "auto_swap_enable_scope_all_message": "Do this once. After that, Bitcoin and USDC you deposit to Bringin convert to Euro automatically, with no code each time.",
+  "auto_swap_enable_scope_asset_message": "Do this once for {asset}. After that, {asset} you deposit to Bringin converts to Euro automatically, with no code each time.",
+  "@auto_swap_enable_scope_asset_message": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "asset"
+      }
+    }
+  },
+  "auto_swap_enable_title": "Verify to enable auto-swap",
+  "auto_swap_enable_title_asset": "Verify to fund with {asset}",
+  "@auto_swap_enable_title_asset": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "asset"
+      }
+    }
+  },
+  "auto_swap_enable_action_resend_code": "Resend code",
+  "auto_swap_enable_status_waiting_signature": "Waiting for signature…",
+  "auto_swap_enable_status_verifying": "Verifying…",
+  "auto_swap_enable_action_verify": "Verify",
+  "auto_swap_enable_status_setting_up": "Setting up auto-swap…",
+  "auto_swap_enable_message_passkey_waiting": "Waiting for signature. Follow the prompt from your device.",
+  "auto_swap_enable_message_passkey": "Verify it's you with your face, fingerprint, or device PIN. {scope}",
+  "@auto_swap_enable_message_passkey": {
+    "placeholders": {
+      "scope": {
+        "type": "String",
+        "example": "scope"
+      }
+    }
+  },
+  "auto_swap_enable_message_totp": "Enter the code from your authenticator app. {scope}",
+  "@auto_swap_enable_message_totp": {
+    "placeholders": {
+      "scope": {
+        "type": "String",
+        "example": "scope"
+      }
+    }
+  },
+  "auto_swap_enable_message_sms": "Add the verification code we sent to your mobile number. {scope}",
+  "@auto_swap_enable_message_sms": {
+    "placeholders": {
+      "scope": {
+        "type": "String",
+        "example": "scope"
+      }
+    }
+  },
+  "auto_swap_enable_code_label_totp": "Authenticator code",
+  "auto_swap_enable_code_label": "Enter code",
+  "auto_swap_enable_code_aria_label": "Verification code",
+  "auto_swap_enable_action_use_sms": "Use SMS instead",
+  "action_needed_banner_title": "Action needed",
+  "action_needed_banner_action_label": "Action needed — {summary}",
+  "@action_needed_banner_action_label": {
+    "placeholders": {
+      "summary": {
+        "type": "String",
+        "example": "summary"
+      }
+    }
+  },
+  "action_needed_banner_review_title": "Verification under review",
+  "action_needed_banner_review_message": "We have received your documents and are reviewing them. You will get an email as soon as this is done.",
+  "kyc_upgrade_banner_title": "Need higher limits?",
+  "kyc_upgrade_banner_subtitle_total": "You’ve used most of your total limit. Verify in a few minutes to raise it.",
+  "kyc_upgrade_banner_subtitle_monthly": "You’ve used most of your monthly limit. Verify in a few minutes to raise it.",
+  "kyc_upgrade_banner_action_increase_limit": "Increase limit",
+  "org_switcher_personal_account": "Personal account",
+  "org_switcher_business_fallback_name": "Your business",
+  "org_switcher_loading_message": "Loading your accounts…",
+  "org_switcher_personal_label": "Personal",
+  "org_switcher_business_label": "Business",
+  "org_switcher_tier_label": "Tier {tier}",
+  "@org_switcher_tier_label": {
+    "placeholders": {
+      "tier": {
+        "type": "String",
+        "example": "tier"
+      }
+    }
+  },
+  "org_switcher_status_adding_business": "Adding business account…",
+  "org_switcher_action_add_business": "Add business account",
+  "org_switcher_action_account_details": "Account details",
+  "org_switcher_kyb_verified": "Verified",
+  "org_switcher_kyb_action_needed": "Action needed",
+  "org_switcher_kyb_setup_needed": "Setup needed",
+  "org_switcher_kyb_in_review": "In review",
+  "payment_account_banner_title": "Receive money from anyone",
+  "payment_account_banner_action_upgrade": "Upgrade your Euro account",
+  "payment_account_banner_message": "Upgrade your Euro account to a payment account to accept transfers from other people and pay third parties. Same IBAN, same balance.",
+  "payment_account_upgrade_link_label": "Upgrade",
+  "payment_account_consent_title": "Upgrade your Euro account",
+  "payment_account_consent_action_not_now": "Not now",
+  "payment_account_consent_action_accept": "Accept and upgrade",
+  "payment_account_consent_intro": "Your Euro account becomes a payment account. Your IBAN and balance stay exactly the same. Here's what changes:",
+  "payment_account_consent_benefit_receive_title": "Receive euros from anyone",
+  "payment_account_consent_benefit_receive_text": "Customers, employers, friends. Transfers no longer have to come from an account in your name.",
+  "payment_account_consent_benefit_pay_title": "Pay other people and companies",
+  "payment_account_consent_benefit_pay_text": "Send euros to any IBAN. You tell us who the account holder is.",
+  "payment_account_consent_benefit_checks_title": "Some payments are checked",
+  "payment_account_consent_benefit_checks_text": "Payments to or from other people can be held briefly for a compliance check. We'll let you know.",
+  "payment_account_consent_agree_message": "I have read and agree to the <link>Payment Account Terms</link> (version {version})",
+  "@payment_account_consent_agree_message": {
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "version"
+      }
+    }
+  },
+  "payment_account_consent_error_unavailable": "Payments to and from anyone aren't available yet. Please try again later.",
+  "payment_account_consent_error_owner_only": "Only an owner of this business can change this.",
+  "referral_welcome_title": "Get up to {cap} fee back on your first transaction",
+  "@referral_welcome_title": {
+    "placeholders": {
+      "cap": {
+        "type": "String",
+        "example": "cap"
+      }
+    }
+  },
+  "referral_welcome_gift_from": "Gift from {name} · up to {cap} back",
+  "@referral_welcome_gift_from": {
+    "placeholders": {
+      "cap": {
+        "type": "String",
+        "example": "cap"
+      },
+      "name": {
+        "type": "String",
+        "example": "name"
+      }
+    }
+  },
+  "referral_welcome_gift": "Up to {cap} back",
+  "@referral_welcome_gift": {
+    "placeholders": {
+      "cap": {
+        "type": "String",
+        "example": "cap"
+      }
+    }
+  },
+  "referral_welcome_step_kyc": "KYC approved",
+  "referral_welcome_step_kyb": "Business verified",
+  "referral_welcome_step_first_tx": "First transaction",
+  "referral_welcome_days_left": "{count, plural, =1{1 day left} other{# days left}}",
+  "@referral_welcome_days_left": {
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "example": "3"
+      }
+    }
+  },
+  "referral_welcome_action_buy": "Buy Bitcoin",
+  "referral_welcome_paid_title": "{amount} cashback received",
+  "@referral_welcome_paid_title": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "amount"
+      }
+    }
+  },
+  "referral_welcome_paid_body": "Your first transaction fee is back. Fee-free, as promised.",
+  "referral_welcome_cashback_label": "Welcome cashback",
+  "referral_welcome_bonus_label": "Welcome bonus",
+  "referral_welcome_business_title": "Get {amount} back on your first transaction",
+  "@referral_welcome_business_title": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "amount"
+      }
+    }
+  },
+  "referral_welcome_business_gift_from": "Gift from {name} · paid on your first buy, sell or swap",
+  "@referral_welcome_business_gift_from": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "name"
+      }
+    }
+  },
+  "referral_welcome_business_gift": "Paid on your first buy, sell or swap",
+  "referral_welcome_business_paid_title": "{amount} welcome bonus received",
+  "@referral_welcome_business_paid_title": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "amount"
+      }
+    }
+  },
+  "referral_welcome_business_paid_body": "Your welcome bonus is in your Euro account.",
+  "sca_challenge_error_passkey_unfinished": "Passkey verification did not finish. Please try again.",
+  "sca_challenge_title_passkey": "Approve this action with your passkey",
+  "sca_challenge_title": "Verify it's you",
+  "sca_challenge_status_waiting_signature": "Waiting for signature…",
+  "sca_challenge_status_verifying": "Verifying…",
+  "sca_challenge_action_verify": "Verify",
+  "sca_challenge_recover_aria_label": "Use a different number",
+  "sca_challenge_action_try_another_way": "Try another way",
+  "sca_challenge_action_cant_access_number": "Can’t access this number?",
+  "sca_challenge_code_label": "Enter code",
+  "sca_challenge_code_hint": "Enter the 6-digit code to continue.",
+  "sca_challenge_code_aria_label": "SCA verification code",
+  "sca_challenge_resend_prompt": "Didn’t get the code?",
+  "sca_challenge_status_preparing": "Preparing secure verification…",
+  "sca_challenge_message_waiting_signature": "Waiting for signature… Follow the prompt from your device.",
+  "sca_challenge_message_passkey": "Verify it’s you with your face or fingerprint.",
+  "sca_challenge_message_totp": "Enter the 6-digit code from your authenticator app.",
+  "sca_challenge_message_sms_generic": "Enter the 6-digit code we sent to your mobile number.",
+  "sca_challenge_message_sms": "Enter the 6-digit code we sent to {phone}.",
+  "@sca_challenge_message_sms": {
+    "placeholders": {
+      "phone": {
+        "type": "String",
+        "example": "phone"
+      }
+    }
+  },
+  "sca_challenge_error_start": "We couldn’t start verification. Please try again.",
+  "wallet_next_steps_action_verify": "Verify",
+  "wallet_next_steps_action_add": "Add",
+  "wallet_next_steps_action_save": "Save",
+  "wallet_next_steps_aria_label": "Wallet next steps",
+  "wallet_next_steps_title": "Finish your wallet",
+  "wallet_next_steps_progress": "{done} of {total}",
+  "@wallet_next_steps_progress": {
+    "placeholders": {
+      "done": {
+        "type": "String",
+        "example": "done"
+      },
+      "total": {
+        "type": "String",
+        "example": "total"
+      }
+    }
+  },
+  "wallet_next_steps_list_aria_label": "Steps to finish your wallet",
+  "wallet_next_steps_created": "Wallet created",
+  "wallet_passkey_nudge_title": "Add a passkey to protect your wallet",
+  "wallet_passkey_nudge_action_label": "Add a passkey in Settings → Login & security",
+  "wallet_passkey_nudge_message": "Right now you confirm it’s you only by SMS.",
+  "transactions_meta_title": "Transactions",
+  "transactions_title": "Transactions",
+  "transactions_loading_label": "Loading transactions",
+  "transactions_filter_aria_label": "Filter transactions",
+  "transactions_filter_all": "All",
+  "transactions_filter_euro_account": "Euro account",
+  "transactions_filter_cards": "Cards",
+  "transactions_filter_bitcoin_wallet": "Bitcoin wallet",
+  "transactions_filter_swaps": "Swaps",
+  "transactions_empty_euro_account_title": "No Euro account transactions",
+  "transactions_empty_euro_account_body": "Deposits, withdrawals and payouts will show up here.",
+  "transactions_empty_cards_title": "No card transactions",
+  "transactions_empty_cards_body": "Card payments and fees will show up here.",
+  "transactions_empty_bitcoin_wallet_title": "No Bitcoin wallet transactions",
+  "transactions_empty_bitcoin_wallet_body": "Bitcoin you send, receive or sell from your wallet will show up here.",
+  "transactions_empty_swaps_title": "No swaps",
+  "transactions_empty_swaps_body": "Buys, sells and conversions will show up here.",
+  "transactions_empty_title": "No transactions yet!",
+  "transactions_empty_body": "All your transactions will show up here.",
+  "transactions_group_earlier": "Earlier",
+  "tx_asset_bitcoin": "Bitcoin",
+  "tx_asset_usdc": "USDC",
+  "tx_asset_ethereum": "Ethereum",
+  "tx_asset_polygon": "Polygon",
+  "tx_asset_euros": "Euros",
+  "tx_network_solana": "Solana",
+  "tx_network_bnb_smart_chain": "BNB Smart Chain",
+  "tx_network_lightning": "Lightning",
+  "tx_network_spark": "Spark",
+  "tx_amount_sats": "{amount} sats",
+  "@tx_amount_sats": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_amount_btc_with_sats": "{btc} ({sats} sats)",
+  "@tx_amount_btc_with_sats": {
+    "placeholders": {
+      "btc": {
+        "type": "String",
+        "example": "x"
+      },
+      "sats": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_rail_lightning_network": "Lightning network",
+  "tx_rail_lightning_address": "Lightning address",
+  "tx_rail_on_chain": "On-chain",
+  "tx_subtype_pro": "Pro",
+  "tx_subtype_buy": "Buy",
+  "tx_subtype_sell": "Sell",
+  "tx_subtype_send": "Send",
+  "tx_subtype_add": "Add",
+  "tx_subtype_card_fee": "Card fee",
+  "tx_subtype_refund": "Refund",
+  "tx_subtype_cashback": "Cashback",
+  "tx_subtype_rewards": "Rewards",
+  "tx_subtype_deposit": "Deposit",
+  "tx_subtype_receive": "Receive",
+  "tx_subtype_swap": "Swap",
+  "tx_type_atm_withdrawal": "ATM withdrawal",
+  "tx_label_lightning_wallet": "Lightning wallet",
+  "tx_label_wallet": "Wallet",
+  "tx_label_sold_bitcoin": "Sold Bitcoin",
+  "tx_label_selling_bitcoin": "Selling Bitcoin",
+  "tx_label_to_euro_account": "To Euro account",
+  "tx_label_to_bank": "To Bank",
+  "tx_label_atm_withdrawal": "ATM Withdrawal",
+  "tx_label_card_payment": "Card payment",
+  "tx_label_to_card_balance": "To Card balance",
+  "tx_label_sell_btc": "Sell BTC",
+  "tx_label_currency_swap": "Currency swap",
+  "tx_label_transaction": "Transaction",
+  "tx_label_asset_received": "{asset} received",
+  "@tx_label_asset_received": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_label_asset_sent": "{asset} sent",
+  "@tx_label_asset_sent": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_row_bought_asset": "Bought {asset}",
+  "@tx_row_bought_asset": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_row_sold_asset": "Sold {asset}",
+  "@tx_row_sold_asset": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_row_sent_asset": "Sent {asset}",
+  "@tx_row_sent_asset": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_row_received_asset": "Received {asset}",
+  "@tx_row_received_asset": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_row_verb_bought": "Bought",
+  "tx_row_verb_sold": "Sold",
+  "tx_row_verb_sent": "Sent",
+  "tx_row_verb_received": "Received",
+  "tx_row_detail_bringin_pro": "Bringin Pro",
+  "tx_row_moved_to_card_balance": "Moved to Card balance",
+  "tx_row_moved_to_euro_account": "Moved to Euro account",
+  "tx_row_moved_between_accounts": "Moved between accounts",
+  "tx_row_card_refund": "Card refund",
+  "tx_explain_cashback": "Good news — you've received cashback from us. The credited amount is now available in your account.",
+  "tx_explain_rewards": "Congratulations! You've earned a reward from Bringin.",
+  "tx_explain_refund": "We've finished processing your refund. The refunded amount is now in your account.",
+  "tx_card_type_physical": "Physical",
+  "tx_card_type_virtual": "Virtual",
+  "tx_card_used_bitcoin": "Bitcoin card",
+  "tx_card_used_euro": "Euro card",
+  "tx_card_transaction": "Card transaction",
+  "tx_detail_type_euro_withdrawal": "Euro Withdrawal",
+  "tx_detail_type_euro_deposit": "Euro Deposit",
+  "tx_detail_type_card_payment": "Card Payment",
+  "tx_detail_type_card_authorization_reversal": "Card Authorization Reversal",
+  "tx_detail_type_card_transaction_refund": "Card Transaction Refund",
+  "tx_detail_type_card_authorization_release": "Card Authorization Release",
+  "tx_detail_type_card_declined": "Card Declined",
+  "tx_detail_type_card_settlement_confirmed": "Card Settlement Confirmed",
+  "tx_detail_type_card_creation_fee": "Card Creation Fee",
+  "tx_detail_type_referral_reward": "Referral reward",
+  "tx_detail_type_welcome_cashback": "Welcome cashback",
+  "tx_detail_type_welcome_bonus": "Welcome bonus",
+  "tx_detail_type_exchange_rate_change": "Exchange rate change",
+  "tx_detail_type_top_up": "Top up",
+  "tx_detail_type_bitcoin_to_euro_swap": "Bitcoin To Euro Swap",
+  "tx_detail_type_sold_asset": "Sold {asset}",
+  "@tx_detail_type_sold_asset": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_detail_type_bought_asset": "Bought {asset}",
+  "@tx_detail_type_bought_asset": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_detail_type_asset_sent": "{asset} Sent",
+  "@tx_detail_type_asset_sent": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_detail_type_asset_received": "{asset} Received",
+  "@tx_detail_type_asset_received": {
+    "placeholders": {
+      "asset": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "tx_status_started": "Started",
+  "tx_status_in_progress": "In progress",
+  "tx_status_partly_paid": "Partly paid",
+  "tx_status_needs_approval": "Needs your approval",
+  "tx_status_on_its_way": "On its way",
+  "tx_status_completed": "Completed",
+  "tx_status_failed": "Failed",
+  "tx_status_cancelled": "Cancelled",
+  "tx_status_expired": "Expired",
+  "tx_status_on_hold": "On hold",
+  "tx_status_declined": "Declined",
+  "tx_status_need_action": "Need action",
+  "tx_stage_waiting_for_bitcoin": "Waiting for your Bitcoin",
+  "tx_stage_waiting_for_network": "Waiting for network confirmation",
+  "tx_stage_waiting_for_rest": "Waiting for the rest of your Bitcoin",
+  "tx_stage_exchanging": "Exchanging now",
+  "tx_stage_adjusting_rate": "Adjusting for the rate change",
+  "tx_stage_getting_ready": "Getting ready to send",
+  "tx_stage_confirm_send_bank": "Confirm to send to your bank",
+  "tx_stage_bank_processing": "Your bank is processing this",
+  "tx_stage_confirm_send_bitcoin": "Confirm to send your Bitcoin",
+  "tx_stage_confirm_continue": "Confirm to continue",
+  "tx_stage_need_information": "We need more information",
+  "tx_failure_lightning": "The Lightning payment couldn't go through. Your funds weren't sent — you can try again.",
+  "tx_failure_swap": "We couldn't complete the exchange. Your funds are safe in your account.",
+  "tx_failure_sepa": "Your bank couldn't accept the transfer. Check your bank details and try again.",
+  "tx_failure_compliance": "We can't complete this transaction. Contact us at support@bringin.xyz and we'll help.",
+  "tx_failure_generic": "Something went wrong. Contact us at support@bringin.xyz and we'll help.",
+  "tx_restricted_title": "This action is currently restricted",
+  "tx_restricted_body": "Your account is active, but this type of transaction is temporarily restricted. Contact {email} for details — you can keep using the rest of the app.",
+  "@tx_restricted_body": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_detail_meta_title": "Transaction details",
+  "transaction_detail_loading_label": "Loading transaction",
+  "transaction_detail_title": "Transaction details",
+  "transaction_detail_loading": "Loading…",
+  "transaction_detail_load_error_title": "We couldn’t load this transaction",
+  "transaction_detail_load_error_message": "Check your connection and try again.",
+  "transaction_detail_not_found_title": "We can’t find this transaction",
+  "transaction_detail_not_found_message": "It may already be resolved, or it’s older than the history we can show here. You can check your recent activity in transactions.",
+  "transaction_detail_action_view_transactions": "View transactions",
+  "transaction_detail_action_contact_support": "Contact support",
+  "transaction_detail_explorer_default_link": "View on mempool.space",
+  "transaction_detail_pending_value": "Pending",
+  "transaction_detail_explanation_title": "Why you received this",
+  "transaction_detail_declined_title": "This payment was declined",
+  "transaction_detail_failed_title": "This transaction failed",
+  "transaction_detail_lightning_address_label": "Lightning address",
+  "transaction_detail_lightning_address_copy": "lightning address",
+  "transaction_detail_usdc_address_label": "USDC address",
+  "transaction_detail_usdc_address_copy": "usdc address",
+  "transaction_detail_bitcoin_address_label": "Bitcoin address",
+  "transaction_detail_bitcoin_address_copy": "bitcoin address",
+  "transaction_detail_sent_to_label": "Sent to",
+  "transaction_detail_sent_to_copy": "sent to",
+  "transaction_detail_to_label": "To",
+  "transaction_detail_euro_account_value": "Euro account",
+  "transaction_detail_destination_iban_label": "Destination IBAN",
+  "transaction_detail_account_holder_label": "Account holder",
+  "transaction_detail_saved_as_label": "Saved as",
+  "transaction_detail_type_label": "Transaction type",
+  "transaction_detail_received_from_label": "Received from",
+  "transaction_detail_id_label": "Transaction ID",
+  "transaction_detail_description_label": "Description",
+  "transaction_detail_reference_label": "Reference",
+  "transaction_detail_sender_iban_label": "Sender beneficiary IBAN",
+  "transaction_detail_sender_name_label": "Sender beneficiary name",
+  "transaction_detail_bank_reference_label": "Bank reference",
+  "transaction_detail_date_label": "Date and time",
+  "transaction_detail_status_label": "Transaction status",
+  "transaction_detail_stage_label": "What's happening",
+  "transaction_detail_network_label": "Network",
+  "transaction_detail_amount_label": "Amount",
+  "transaction_detail_original_amount_label": "Original amount",
+  "transaction_detail_card_type_label": "Card type",
+  "transaction_detail_category_label": "Category",
+  "transaction_detail_city_label": "City",
+  "transaction_detail_country_label": "Country",
+  "transaction_detail_card_used_label": "Card used",
+  "transaction_detail_rate_label": "Rate",
+  "transaction_detail_bringin_fee_label": "Bringin fee",
+  "transaction_detail_network_fee_label": "Network fee",
+  "transaction_detail_fee_label": "Fee",
+  "transaction_detail_deposit_transaction_label": "Deposit transaction",
+  "transaction_detail_transaction_label": "Transaction",
+  "transaction_detail_payment_hash_label": "Payment hash",
+  "transaction_detail_preimage_label": "Preimage",
+  "transaction_detail_deposit_iban_label": "Deposit IBAN",
+  "transaction_detail_deposit_name_label": "Deposit name",
+  "transaction_detail_exchange_fee_label": "Exchange fee",
+  "transaction_detail_withdrawal_fee_label": "Withdrawal fee",
+  "transaction_detail_blockchain_hash_label": "Blockchain hash",
+  "transaction_detail_iban_copy": "IBAN",
+  "transaction_detail_address_copy": "address",
+  "transaction_detail_id_copy": "transaction ID",
+  "transaction_detail_bank_reference_copy": "bank reference",
+  "transaction_detail_payment_hash_copy": "payment hash",
+  "transaction_detail_preimage_copy": "preimage",
+  "transaction_metadata_title": "Notes and documents",
+  "transaction_metadata_intro": "Keep receipts and reconciliation details with this payment.",
+  "transaction_metadata_note_label": "Note",
+  "transaction_metadata_note_placeholder": "Add a note to help with reconciliation",
+  "transaction_metadata_action_clear": "Clear",
+  "transaction_metadata_action_save_note": "Save note",
+  "transaction_metadata_attachments_title": "Attachments",
+  "transaction_metadata_attachments_aria_label": "Attached documents",
+  "transaction_metadata_action_download": "Download",
+  "transaction_metadata_action_retry_verification": "Retry verification",
+  "transaction_metadata_action_check_upload": "Check upload",
+  "transaction_metadata_action_delete": "Delete",
+  "transaction_metadata_upload_title": "Add a document",
+  "transaction_metadata_upload_hint": "PDF, JPG, JPEG, PNG or WebP, up to 10 MB",
+  "transaction_metadata_action_choose_file": "Choose file",
+  "transaction_metadata_file_input_aria_label": "Choose a document to attach",
+  "transaction_metadata_limit_message": "You have attached the maximum of two documents.",
+  "transaction_metadata_delete_title": "Delete document?",
+  "transaction_metadata_action_keep_document": "Keep document",
+  "transaction_metadata_action_delete_document": "Delete document",
+  "transaction_metadata_status_preparing": "Preparing upload",
+  "transaction_metadata_status_uploading": "Uploading",
+  "transaction_metadata_status_verifying": "Verifying",
+  "transaction_metadata_status_incomplete": "Upload incomplete",
+  "transaction_metadata_status_ready": "Ready",
+  "transaction_metadata_status_expired": "Upload expired",
+  "transaction_metadata_status_processing": "Processing",
+  "transaction_metadata_delete_message": "This removes {fileName} from the transaction. You cannot undo this action.",
+  "@transaction_metadata_delete_message": {
+    "placeholders": {
+      "fileName": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_metadata_delete_message_generic": "This removes this document from the transaction. You cannot undo this action.",
+  "transaction_metadata_size_bytes": "{size} B",
+  "@transaction_metadata_size_bytes": {
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_metadata_size_kb": "{size} KB",
+  "@transaction_metadata_size_kb": {
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_metadata_size_mb": "{size} MB",
+  "@transaction_metadata_size_mb": {
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_metadata_error_empty_document": "Choose a document that is not empty.",
+  "transaction_metadata_error_too_large": "Documents must be 10 MB or smaller.",
+  "transaction_metadata_error_file_type": "Choose a PDF, JPG, PNG or WebP document.",
+  "transaction_metadata_error_extension_mismatch": "This document’s extension does not match its file type. Choose another file.",
+  "transaction_metadata_error_note_invalid": "We couldn’t save this note. Keep it to one line and 280 characters.",
+  "transaction_metadata_error_upload_network": "We couldn’t upload this document. Check your connection and try again.",
+  "transaction_metadata_error_upload_failed": "We couldn’t upload this document. Please remove it and try again.",
+  "transaction_metadata_error_session": "Please reload the page and sign in again.",
+  "transaction_metadata_error_forbidden": "You do not have permission to edit this transaction.",
+  "transaction_metadata_error_unavailable": "This transaction is no longer available.",
+  "transaction_metadata_error_max_documents": "You can attach up to two documents to a transaction.",
+  "transaction_metadata_error_document_gone": "This document is no longer available.",
+  "transaction_metadata_error_storage": "Document storage is temporarily unavailable. Please try again shortly.",
+  "transaction_metadata_error_verify": "We couldn’t verify this document. Check the file type and try again.",
+  "transaction_metadata_error_network": "Check your connection and try again.",
+  "transaction_metadata_error_bad_response": "We couldn’t read the server response. Please try again.",
+  "transaction_partial_title": "Complete payment",
+  "transaction_partial_loading": "Loading the payment details…",
+  "transaction_partial_load_error_title": "We couldn’t load this payment",
+  "transaction_partial_load_error_message": "{message} If it keeps happening, contact support@bringin.xyz with this transaction’s order ID.",
+  "@transaction_partial_load_error_message": {
+    "placeholders": {
+      "message": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_partial_complete_title": "Nothing left to pay",
+  "transaction_partial_complete_message": "We’ve received the full amount. This payment is being processed and will finish on its own.",
+  "transaction_partial_lead": "Part of this payment arrived. Send the remaining <strong>{amount}</strong> to the same address to complete it.",
+  "@transaction_partial_lead": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_partial_qr_aria_label": "Payment QR code",
+  "transaction_partial_address_label": "Bitcoin address",
+  "transaction_partial_address_copy": "address",
+  "transaction_partial_received_label": "Already received",
+  "transaction_partial_pay_before_label": "Pay before",
+  "transaction_confirmation_action_download": "Download confirmation (PDF)",
+  "transaction_confirmation_error_title": "We couldn’t download your confirmation",
+  "transaction_sandbox_badge": "Sandbox",
+  "transaction_sandbox_title": "Simulate the bank's answer",
+  "transaction_sandbox_message": "Sandbox payments don't settle on their own. Choose what happens to this one.",
+  "transaction_sandbox_action_complete": "Mark as completed",
+  "transaction_sandbox_action_fail": "Mark as failed",
+  "transaction_sandbox_marked_completed": "Marked as completed. The status updates in a few seconds.",
+  "transaction_sandbox_marked_failed": "Marked as failed. The status updates in a few seconds.",
+  "transaction_need_action_resume_error_title": "The transaction could not be resumed",
+  "transaction_need_action_not_ready": "This step is not available on web yet — the mobile app can complete it today.",
+  "transaction_resolution_loading": "Loading…",
+  "transaction_resolution_not_found": "That transaction could not be found.",
+  "transaction_resolution_error_title": "That didn’t work",
+  "transaction_new_destination_meta_title": "New destination",
+  "transaction_resume_lightning_meta_title": "Resume Lightning transfer",
+  "transaction_new_destination_title": "New destination",
+  "transaction_new_destination_body": "Your Lightning Network payment didn't complete. Your Bitcoin is held safely. Paste a fresh Lightning invoice or a Lightning address below.",
+  "transaction_new_destination_amount_label": "We will send",
+  "transaction_resume_lightning_title": "Resume Lightning transfer",
+  "transaction_resume_lightning_body": "Your previous invoice can no longer be paid. Paste a fresh Lightning invoice or a Lightning address below and we’ll finish the transfer.",
+  "transaction_resume_lightning_amount_label": "Withdrawable amount",
+  "transaction_lightning_destination_wrong_flow": "This transaction doesn’t need a new Lightning destination. Go back to see what it needs.",
+  "transaction_lightning_destination_over_cap_title": "Send on-chain instead",
+  "transaction_lightning_destination_over_cap_message": "This transfer is above the €1,000 Lightning limit set by EU Travel Rule. Share a Bitcoin address and we’ll finish it on-chain.",
+  "transaction_lightning_destination_action_continue_onchain": "Continue on-chain",
+  "transaction_lightning_destination_action_send": "Send Bitcoin",
+  "transaction_lightning_destination_input_label": "Lightning invoice or address",
+  "transaction_lightning_destination_input_placeholder": "lnbc… or name@wallet.com",
+  "transaction_lightning_destination_hint_address": "We’ll request {amount} from this Lightning address.",
+  "@transaction_lightning_destination_hint_address": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_lightning_destination_hint_invoice": "Generate the invoice in your own wallet, for {amount} or less, or enter a Lightning address.",
+  "@transaction_lightning_destination_hint_invoice": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_lightning_destination_error_no_amount": "We can’t read the amount to send, so paste an invoice instead.",
+  "transaction_lightning_destination_error_not_invoice": "That doesn’t look like a Lightning invoice or address.",
+  "transaction_lightning_destination_error_too_much": "This invoice asks for {invoice} sats but only {held} sats are held. Generate one for {held} sats or less.",
+  "@transaction_lightning_destination_error_too_much": {
+    "placeholders": {
+      "invoice": {
+        "type": "String",
+        "example": "x"
+      },
+      "held": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_send_to_bank_meta_title": "Send to your bank",
+  "transaction_send_to_bank_title": "Send to your bank",
+  "transaction_send_to_bank_verify_title": "Verify transfer",
+  "transaction_send_to_bank_wrong_flow": "This transaction isn’t waiting on a bank transfer. Go back to see what it needs.",
+  "transaction_send_to_bank_error_expired": "This transfer’s code has expired. Go back and start the transfer again.",
+  "transaction_send_to_bank_heading_passkey": "Approve this transfer with your passkey",
+  "transaction_send_to_bank_heading_totp": "Enter your authenticator code",
+  "transaction_send_to_bank_heading_code": "Please enter the verification code sent to your mobile number and email",
+  "transaction_send_to_bank_action_confirm_send": "Confirm and send",
+  "transaction_send_to_bank_heading": "Your Bitcoin has been converted to Euro",
+  "transaction_send_to_bank_subline": "The Euro is in your Bringin account. Confirm below to start the bank transfer to your bank.",
+  "transaction_send_to_bank_summary_title": "Transfer summary",
+  "transaction_send_to_bank_amount_label": "Amount",
+  "transaction_send_to_bank_bank_label": "Destination bank",
+  "transaction_send_to_bank_bank_checking": "Checking…",
+  "transaction_send_to_bank_bank_unknown": "Not shown",
+  "transaction_send_to_bank_unknown_bank_title": "We couldn’t confirm the destination bank",
+  "transaction_send_to_bank_unknown_bank_message": "The transfer will still go to the account you chose when you started this sale. If that doesn’t sound right, contact {email} before confirming.",
+  "@transaction_send_to_bank_unknown_bank_message": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_send_to_bank_action_confirm_start": "Confirm and start the transfer",
+  "transaction_rescue_onchain_meta_title": "Recover your Bitcoin",
+  "transaction_rescue_onchain_title": "Recover your Bitcoin",
+  "transaction_rescue_onchain_wrong_flow": "There is no held Bitcoin to recover on this transaction. Go back to see what it needs.",
+  "transaction_rescue_onchain_error_refund_pending": "Your Lightning payment is still being refunded. Please try again in a moment.",
+  "transaction_rescue_onchain_blocked_title": "Lightning transfer blocked",
+  "transaction_rescue_onchain_blocked_message": "The amount is above the €1,000 Lightning limit set by EU Travel Rule. Share a Bitcoin address and we’ll send your Bitcoin on-chain instead — one verification code away.",
+  "transaction_rescue_onchain_input_label": "Bitcoin address",
+  "transaction_rescue_onchain_input_placeholder": "Paste a Bitcoin address",
+  "transaction_rescue_onchain_hint": "Use an address from a wallet you control. We’ll add it to your whitelist.",
+  "transaction_rescue_onchain_error_invalid_address": "Enter a valid Bitcoin address. A Lightning invoice or address won’t work here.",
+  "transaction_verify_meta_title": "Verify",
+  "transaction_verify_title": "Verify",
+  "transaction_verify_wrong_flow": "This transaction does not need a verification code. Go back to see what it needs.",
+  "transaction_verify_error_wallet_not_found": "{message} We couldn’t find the destination wallet to verify — re-save the wallet from the Buy Bitcoin flow and try again.",
+  "@transaction_verify_error_wallet_not_found": {
+    "placeholders": {
+      "message": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_verify_error_already_failed": "This transaction has already failed, so there is nothing left to verify. Contact support if the funds have not come back.",
+  "transaction_verify_error_settling": "This transaction is still settling. Give it a minute, then open it again from Action needed.",
+  "transaction_verify_error_usdc_factor": "USDC purchases require SMS or passkey verification.",
+  "transaction_verify_error_no_passkey_challenge": "No passkey challenge was returned. Open the transaction again and retry.",
+  "transaction_verify_error_switch_sms": "Couldn't switch to SMS. Try again.",
+  "transaction_verify_error_ownership_required": "Wallet ownership verification is required for transfers at or above the Travel Rule threshold.",
+  "transaction_verify_subline_wallet_verification": "Prove you own the destination wallet to release this transfer. This is a one-time check for transfers of €1,000 or more.",
+  "transaction_verify_subline_passkey": "Approve this action with your passkey to complete the transfer.",
+  "transaction_verify_preparing": "Preparing your verification…",
+  "transaction_verify_unavailable_title": "This can’t be verified right now",
+  "transaction_verify_declaration_message": "Confirm you control this wallet to release the USDC you already purchased. Your purchase won’t be repeated.",
+  "transaction_verify_declaration_checkbox": "This is my own wallet",
+  "transaction_verify_submitted_title": "Verification submitted",
+  "transaction_verify_submitted_message": "Your identity check is being reviewed. Once it’s approved, open this transaction again from Action needed to finish the transfer.",
+  "transaction_verify_action_use_sms": "Use SMS instead",
+  "transaction_verify_action_verify": "Verify",
+  "transaction_verify_action_confirm_send": "Confirm and send",
+  "transaction_resume_pro_meta_title": "Activating Pro",
+  "transaction_resume_pro_title": "Activating Pro",
+  "transaction_resume_pro_wrong_flow": "This transaction isn’t a Pro subscription waiting to be finished. Go back to see what it needs.",
+  "transaction_resume_pro_error_finished": "This subscription payment has already finished. If Pro still isn’t active, contact {email} with this order ID.",
+  "@transaction_resume_pro_error_finished": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_resume_pro_error_missing_invoice": "This subscription payment is missing its Lightning invoice, so we can’t finish it safely from here. Contact {email} with this order ID and we’ll sort it out.",
+  "@transaction_resume_pro_error_missing_invoice": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "transaction_resume_pro_error_settling": "This payment is still settling, so there’s no code to enter yet. Give it a minute and try again.",
+  "transaction_resume_pro_error_no_passkey_challenge": "No passkey challenge was returned. Try the transaction again.",
+  "transaction_resume_pro_error_switch_sms": "Couldn't switch to SMS. Try again.",
+  "transaction_resume_pro_heading_confirm": "Confirm your Pro subscription",
+  "transaction_resume_pro_subline_passkey": "Approve this action with your passkey to release the Lightning payment for your subscription.",
+  "transaction_resume_pro_subline_code": "Enter the code we sent you to release the Lightning payment for your subscription.",
+  "transaction_resume_pro_preparing": "Preparing your Pro subscription…",
+  "transaction_resume_pro_error_title": "Something went wrong",
+  "transaction_resume_pro_action_retry": "Retry",
+  "transaction_resume_pro_action_confirm_send": "Confirm and send",
+  "action_needed_meta_title": "Action needed",
+  "action_needed_title": "Action needed",
+  "action_needed_loading": "Loading…",
+  "action_needed_summary": "{count, plural, =0{Everything is up to date.} =1{1 item needs your review.} other{# items need your review.}}",
+  "@action_needed_summary": {
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "example": "3"
+      }
+    }
+  },
+  "action_needed_group_earlier": "Earlier",
+  "action_needed_error_travel_rule": "Deposit declarations could not be loaded. Any other items are shown below.",
+  "action_needed_tax_title": "Add your tax info",
+  "action_needed_tax_subtitle": "Required by EU rules",
+  "action_needed_tax_duration": "About 2 min",
+  "action_needed_kyc_paused_title": "Your account is paused",
+  "action_needed_kyc_rejected_title": "Verification could not be approved",
+  "action_needed_kyc_required_title": "A quick verification step",
+  "action_needed_kyc_unfinished_title": "Finish your verification",
+  "action_needed_kyc_paused_subtitle": "Contact support to restore it",
+  "action_needed_kyc_rejected_support_subtitle": "Contact support to continue",
+  "action_needed_kyc_rejected_resubmit_subtitle": "Check the details and resubmit",
+  "action_needed_kyc_open_subtitle": "Takes a few minutes. Your account keeps working meanwhile",
+  "action_needed_kyc_deadline_subtitle": "Please complete it by {deadline}",
+  "@action_needed_kyc_deadline_subtitle": {
+    "placeholders": {
+      "deadline": {
+        "type": "String",
+        "example": "31 Dec, 2026"
+      }
+    }
+  },
+  "action_needed_kyc_action_opening": "Opening…",
+  "action_needed_kyc_action_contact_support": "Contact support",
+  "action_needed_kyc_action_resubmit": "Resubmit",
+  "action_needed_kyc_action_get_started": "Get started",
+  "action_needed_kyc_blocked_tab_message": "Your browser blocked the new tab. <link>Open verification</link>",
+  "action_needed_code_error_invalid": "Invalid verification code. Please try again.",
+  "action_needed_code_error_expired": "That code has expired. Tap \"Send again\" for a new one.",
+  "action_needed_code_error_failed": "Verification failed. Please try again.",
+  "action_needed_flow_verify_transfer_title": "Verify transfer",
+  "action_needed_flow_verify_transfer_alert": "Your Bitcoin transfer is waiting for your verification. Confirm it to complete the transfer.",
+  "action_needed_flow_verify_usdc_transfer_alert": "Your USDC transfer is waiting for your verification. Confirm it to complete the transfer.",
+  "action_needed_flow_continue_verification_cta": "Continue verification",
+  "action_needed_flow_resume_transfer_title": "Resume transfer",
+  "action_needed_flow_resume_transfer_alert": "Your Lightning Network payment didn't complete. Your Bitcoin is held safely. Share a fresh Lightning invoice or address.",
+  "action_needed_flow_resume_transfer_cta": "Provide a new destination",
+  "action_needed_flow_send_to_bank_title": "Send to bank",
+  "action_needed_flow_send_to_bank_alert": "Your Bitcoin has been converted to Euro. The Euro is in your Bringin account. Start the bank transfer to send it to your bank.",
+  "action_needed_flow_send_to_bank_cta": "Send to my bank",
+  "action_needed_flow_resume_transaction_title": "Resume transaction",
+  "action_needed_flow_resume_purchase_alert": "Your automatic Bitcoin purchase didn't complete. Your funds are safe. Tap below to retry.",
+  "action_needed_flow_resume_withdrawal_alert": "Your automatic Euro withdrawal didn't complete. Your funds are safe. Tap below to retry.",
+  "action_needed_flow_resume_transaction_cta": "Resume the transaction",
+  "action_needed_flow_send_more_title": "Send more Bitcoin",
+  "action_needed_flow_send_more_alert": "Your Bitcoin deposit has arrived in your Bringin account but is below the minimum needed to convert to Euro. Send more Bitcoin to the same deposit address to start the conversion, or contact us at {email} to recover the Bitcoin.",
+  "@action_needed_flow_send_more_alert": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "support@bringin.xyz"
+      }
+    }
+  },
+  "action_needed_flow_send_more_cta": "Contact support",
+  "action_needed_flow_verify_withdrawal_title": "Verify withdrawal",
+  "action_needed_flow_verify_withdrawal_alert": "This transaction needs your verification to proceed.",
+  "action_needed_flow_partial_order_alert": "This transaction was partially completed and needs your attention.",
+  "action_needed_detail_order_id_label": "Order ID",
+  "action_needed_detail_amount_label": "Amount",
+  "action_needed_detail_source_amount_label": "Source amount",
+  "action_needed_detail_destination_amount_label": "Destination amount",
+  "action_needed_detail_destination_label": "Destination",
+  "action_needed_detail_date_label": "Transaction date",
+  "action_needed_detail_time_label": "Time",
+  "action_needed_support_mail_subject": "Bitcoin deposit below the conversion minimum (order {orderId})",
+  "@action_needed_support_mail_subject": {
+    "placeholders": {
+      "orderId": {
+        "type": "String",
+        "example": "ord-42"
+      }
+    }
+  },
+  "action_needed_support_mail_greeting": "Hi Bringin team,",
+  "action_needed_support_mail_problem": "My Bitcoin deposit for order {orderId} is below the minimum needed to convert to Euro.",
+  "@action_needed_support_mail_problem": {
+    "placeholders": {
+      "orderId": {
+        "type": "String",
+        "example": "ord-42"
+      }
+    }
+  },
+  "action_needed_support_mail_request": "Please help me recover the Bitcoin.",
+  "action_needed_support_mail_thanks": "Thanks,",
+  "wrong_entity_title": "This is in another account",
+  "wrong_entity_message": "This belongs to {entityName}. Switch accounts to continue.",
+  "@wrong_entity_message": {
+    "placeholders": {
+      "entityName": {
+        "type": "String",
+        "example": "Acme Ltd"
+      }
+    }
+  },
+  "wrong_entity_error_title": "We couldn’t switch accounts",
+  "wrong_entity_action_switch": "Switch to {entityName}",
+  "@wrong_entity_action_switch": {
+    "placeholders": {
+      "entityName": {
+        "type": "String",
+        "example": "Acme Ltd"
+      }
+    }
+  },
+  "resolution_otp_error_no_passkey_challenge": "No passkey challenge was returned. Go back and try again.",
+  "resolution_otp_error_passkey_unfinished": "Passkey verification did not finish. Please try again.",
+  "resolution_otp_waiting_signature": "Waiting for signature…",
+  "resolution_otp_passkey_prompt": "Verify this action with your passkey",
+  "resolution_otp_totp_prompt": "Enter the code from your authenticator app",
+  "resolution_otp_sms_prompt": "Please enter the verification code sent to your mobile number and email",
+  "resolution_otp_sent_to_registered": "Sent to your registered mobile number and email address.",
+  "resolution_otp_sent_to_email": "Sent to your registered mobile number or <value>{email}</value>.",
+  "@resolution_otp_sent_to_email": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "you@example.com"
+      }
+    }
+  },
+  "resolution_otp_codes_differ_message": "The codes sent via SMS and email are different — either one works.",
+  "resolution_otp_passkey_follow_prompt": "Follow the prompt from your device.",
+  "resolution_otp_passkey_verify_hint": "Verify it’s you with your face, fingerprint, or device PIN.",
+  "resolution_otp_code_label": "Verification code",
+  "resolution_otp_resend_prompt": "Did not receive the code?",
+  "resolution_otp_action_resend_in": "Send again in {seconds}s",
+  "@resolution_otp_action_resend_in": {
+    "placeholders": {
+      "seconds": {
+        "type": "String",
+        "example": "30"
+      }
+    }
+  },
+  "resolution_otp_action_resend": "Send again",
+  "resolution_otp_passkey_unavailable_prompt": "Cannot use your passkey?",
+  "resolution_otp_totp_unavailable_prompt": "Cannot use your authenticator app?",
+  "resolution_otp_status_sending_sms": "Sending SMS…",
+  "resolution_otp_action_use_sms": "Use SMS instead",
+  "resolution_otp_action_verify": "Verify",
+  "travel_rule_error_title": "That didn’t work",
+  "travel_rule_missing_error_title": "We couldn’t load this deposit",
+  "travel_rule_missing_error_message": "Check your connection and try again.",
+  "travel_rule_missing_loading": "Loading…",
+  "travel_rule_declaration_meta_title": "Transaction needs action",
+  "travel_rule_declaration_title": "Transaction needs action",
+  "travel_rule_declaration_resolved_message": "This deposit is no longer waiting on you. It may already have been declared.",
+  "travel_rule_declaration_submitted_title": "Already submitted",
+  "travel_rule_declaration_submitted_message": "We’re reviewing your declaration. You’ll get the deposit once the checks complete.",
+  "travel_rule_declaration_no_source_title": "We can’t declare this deposit",
+  "travel_rule_declaration_no_source_message": "This deposit doesn’t have a source identifier — please contact support.",
+  "travel_rule_declaration_source_exchange_title": "An exchange or custodian",
+  "travel_rule_declaration_source_exchange_subtitle": "Regulated platform like Coinbase, Kraken etc.",
+  "travel_rule_declaration_source_own_title": "Your own wallet",
+  "travel_rule_declaration_source_own_subtitle": "You control the private keys personally.",
+  "travel_rule_declaration_source_other_title": "Someone else's wallet",
+  "travel_rule_declaration_source_other_subtitle": "Wallet belongs to another individual or company.",
+  "travel_rule_declaration_details_title": "Transaction details",
+  "travel_rule_declaration_amount_label": "Amount",
+  "travel_rule_declaration_received_label": "Received",
+  "travel_rule_declaration_funds_title": "Funds declaration",
+  "travel_rule_declaration_funds_message_lightning": "We require this declaration to comply with the EU Transfer of Funds Regulation for Lightning transfers.",
+  "travel_rule_declaration_funds_message_onchain": "We require this declaration to comply with the EU Transfer of Funds Regulation for on-chain transfers.",
+  "travel_rule_declaration_source_question": "Where did these funds come from?",
+  "travel_rule_declaration_action_next": "Next",
+  "travel_rule_originator_platform_fallback": "that exchange",
+  "travel_rule_originator_error_third_party": "Third-party senders need details we can’t collect here yet. Email {email} with this deposit and we’ll declare it for you.",
+  "@travel_rule_originator_error_third_party": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "support@bringin.xyz"
+      }
+    }
+  },
+  "travel_rule_originator_title": "Originator details",
+  "travel_rule_originator_message": "The Travel Rule needs to know who sent the funds from {platform} — not just which platform it was.",
+  "@travel_rule_originator_message": {
+    "placeholders": {
+      "platform": {
+        "type": "String",
+        "example": "Coinbase"
+      }
+    }
+  },
+  "travel_rule_originator_question": "Who sent these funds?",
+  "travel_rule_originator_self_title": "I sent them myself",
+  "travel_rule_originator_self_subtitle": "From my own account at {platform}.",
+  "@travel_rule_originator_self_subtitle": {
+    "placeholders": {
+      "platform": {
+        "type": "String",
+        "example": "Coinbase"
+      }
+    }
+  },
+  "travel_rule_originator_other_title": "Someone else sent them",
+  "travel_rule_originator_other_subtitle": "Another person or company owns the sending account.",
+  "travel_rule_originator_action_submit": "Submit",
+  "travel_rule_proof_meta_title": "Proof of ownership",
+  "travel_rule_proof_title": "Proof of ownership",
+  "travel_rule_proof_subtitle": "Your own wallet, for transfers of €1,000 or more.",
+  "travel_rule_proof_resolved_message": "This deposit is no longer waiting on you. It may already have been verified.",
+  "travel_rule_proof_no_address_title": "We can’t verify this deposit",
+  "travel_rule_proof_no_address_message": "This deposit has no wallet address to verify — please contact support.",
+  "wallet_ownership_proof_missing_declaration_title": "We can’t verify this wallet yet",
+  "wallet_ownership_proof_missing_declaration_message": "This wallet is missing its declaration reference. Re-add the wallet and try again.",
+  "wallet_ownership_proof_solana_unsupported_message": "Solana wallet verification isn’t supported yet. Keep your buy below €1 000, or choose Ethereum or Polygon.",
+  "wallet_ownership_proof_liveness_title": "Liveness check",
+  "wallet_ownership_proof_liveness_message": "Follow the steps below. We’ll let you know once the check has been reviewed — it can take a few minutes.",
+  "wallet_ownership_proof_already_verified_message": "This wallet is already verified.",
+  "wallet_ownership_proof_liveness_error_start": "The liveness check couldn’t be started right now. Go back and verify with a manual signature instead, or try again in a few minutes.",
+  "wallet_ownership_proof_title": "Prove your ownership",
+  "wallet_ownership_proof_message": "Transfers of €1,000 or more to your own wallet need proof that you control it.",
+  "wallet_ownership_proof_method_question": "How would you like to prove ownership?",
+  "wallet_ownership_proof_method_liveness_title": "Liveness check",
+  "wallet_ownership_proof_method_liveness_subtitle": "Take a quick selfie to verify your identity. Works for any wallet.",
+  "wallet_ownership_proof_method_signature_title": "Manual signature",
+  "wallet_ownership_proof_method_signature_subtitle": "Copy a message, sign it in your wallet, and paste the signature back. Works for any wallet.",
+  "wallet_ownership_proof_badge_advanced": "Advanced",
+  "wallet_ownership_proof_error_signature_required": "Paste the signature from your wallet software.",
+  "wallet_ownership_proof_error_signature_evm": "Paste the EIP-191 signature from your Ethereum or Polygon wallet.",
+  "wallet_ownership_proof_error_message_loading": "The message to sign is still loading. Try again in a moment.",
+  "wallet_ownership_proof_error_signature_mismatch": "Signature didn't match. Double-check the message and try again.",
+  "wallet_ownership_proof_sign_title": "Sign this message",
+  "wallet_ownership_proof_sign_message": "Copy the message below and sign it in your wallet with the address you’re proving, then paste the signature here. Sign it exactly as shown — the check compares it character for character.",
+  "wallet_ownership_proof_sign_evm_message": "Use your wallet’s personal_sign (EIP-191) message-signing option. This proves ownership and doesn’t send any funds.",
+  "wallet_ownership_proof_message_label": "Message to sign",
+  "wallet_ownership_proof_message_preparing": "Preparing the message…",
+  "wallet_ownership_proof_message_copy_label": "message",
+  "wallet_ownership_proof_signature_label": "Signature",
+  "wallet_ownership_proof_signature_placeholder": "Paste the signature",
+  "wallet_ownership_proof_action_verify": "Verify",
+  "vasp_declaration_incoming_title": "Which exchange sent these funds?",
+  "vasp_declaration_incoming_message": "We have to name the platform the {assetLabel} came from. Search for it below — if it isn’t listed, email us at {email} and we’ll add it.",
+  "@vasp_declaration_incoming_message": {
+    "placeholders": {
+      "assetLabel": {
+        "type": "String",
+        "example": "Bitcoin"
+      },
+      "email": {
+        "type": "String",
+        "example": "support@bringin.xyz"
+      }
+    }
+  },
+  "vasp_declaration_outgoing_title": "Which exchange is this address at?",
+  "vasp_declaration_outgoing_message": "We have to name the platform this {assetLabel} goes to. Search for it below — if it isn’t listed, email us at {email} and we’ll add it.",
+  "@vasp_declaration_outgoing_message": {
+    "placeholders": {
+      "assetLabel": {
+        "type": "String",
+        "example": "Bitcoin"
+      },
+      "email": {
+        "type": "String",
+        "example": "support@bringin.xyz"
+      }
+    }
+  },
+  "vasp_declaration_action_next": "Next",
+  "vasp_declaration_search_label": "Exchange or custodian",
+  "vasp_declaration_search_placeholder": "Eg. Coinbase, Kraken, Binance, etc",
+  "vasp_declaration_error_load_title": "We couldn’t load the list",
+  "vasp_declaration_status_searching": "Searching…",
+  "vasp_declaration_empty_message": "No match for “{query}”. Try a shorter name, or email {email} and we’ll add it.",
+  "@vasp_declaration_empty_message": {
+    "placeholders": {
+      "query": {
+        "type": "String",
+        "example": "coin"
+      },
+      "email": {
+        "type": "String",
+        "example": "support@bringin.xyz"
+      }
+    }
+  },
+  "third_party_declaration_incoming_title": "Who sent these funds?",
+  "third_party_declaration_incoming_message": "EU Travel Rule requires the sender’s details when the wallet isn’t yours. We only use them for this compliance check.",
+  "third_party_declaration_incoming_kind_label": "Who is the sender?",
+  "third_party_declaration_incoming_error_kind": "Choose whether the sender is an individual or a company.",
+  "third_party_declaration_incoming_error_date_of_birth": "Enter the sender’s date of birth.",
+  "third_party_declaration_incoming_action_submit": "Submit",
+  "third_party_declaration_outgoing_title": "Who owns this wallet?",
+  "third_party_declaration_outgoing_message": "EU Travel Rule requires the owner’s details when the wallet isn’t yours. We only use them for this compliance check.",
+  "third_party_declaration_outgoing_kind_label": "Who owns this wallet?",
+  "third_party_declaration_outgoing_error_kind": "Choose whether the owner is an individual or a company.",
+  "third_party_declaration_outgoing_error_date_of_birth": "Enter the owner’s date of birth.",
+  "third_party_declaration_outgoing_action_submit": "Next",
+  "third_party_declaration_kind_individual_title": "An individual",
+  "third_party_declaration_kind_individual_subtitle": "A private person controls this wallet.",
+  "third_party_declaration_kind_company_title": "A company",
+  "third_party_declaration_kind_company_subtitle": "A business or other legal entity controls this wallet.",
+  "third_party_declaration_registration_country_label": "Country of registration",
+  "third_party_declaration_error_country_unreadable": "We couldn’t read that country. Please pick it from the list again.",
+  "third_party_declaration_date_of_birth_label": "Date of birth",
+  "third_party_declaration_legal_name_label": "Legal name",
+  "third_party_declaration_lei_label": "LEI",
+  "third_party_declaration_lei_hint": "20-character Legal Entity Identifier",
+  "third_party_declaration_entity_address_label": "Registered address",
+  "incoming_payment_note_received_message": "Payment of {amount} received",
+  "@incoming_payment_note_received_message": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "0,00250000 BTC"
+      }
+    }
+  },
+  "incoming_payment_note_pending_message": "Incoming payment of {amount} — waiting for confirmation",
+  "@incoming_payment_note_pending_message": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "0,00250000 BTC"
+      }
+    }
+  },
+  "incoming_payment_note_more": "+{count} more",
+  "@incoming_payment_note_more": {
+    "placeholders": {
+      "count": {
+        "type": "String",
+        "example": "2"
+      }
+    }
+  },
+  "incoming_payment_note_action_view_explorer": "View on explorer",
+  "travel_rule_row_title": "Bitcoin deposit",
+  "travel_rule_row_verification_needed": "Verification needed",
+  "travel_rule_row_declaration_needed": "Declaration needed",
+  "travel_rule_row_under_review": "Under review",
+  "copy_line_label_value": "{label}: <value>{display}</value>",
+  "@copy_line_label_value": {
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Address"
+      },
+      "display": {
+        "type": "String",
+        "example": "bc1q…"
+      }
+    }
+  },
+  "explorer_view_on": "View on {explorer}",
+  "@explorer_view_on": {
+    "placeholders": {
+      "explorer": {
+        "type": "String",
+        "example": "Etherscan"
+      }
+    }
+  },
+  "bitcoin_address_taproot_unsupported": "Taproot addresses (bc1p…) aren’t supported yet. Use a different address from your wallet — SegWit (bc1q…) or legacy both work.",
+  "referral_tx_referral_reward": "Referral reward",
+  "referral_tx_welcome_cashback": "Welcome cashback",
+  "referral_tx_welcome_cashback_subtitle": "Fee refund on your first transaction",
+  "referral_tx_welcome_bonus": "Welcome bonus",
+  "referral_tx_subtype_reward": "Reward",
+  "referral_tx_subtype_bonus": "Bonus",
+  "referral_tx_why_referral_reward": "You earned this reward because a friend you invited reached a step.",
+  "referral_tx_why_welcome_cashback": "We've refunded the fee on your first transaction, as promised when you joined with an invite.",
+  "referral_tx_why_welcome_bonus": "This is your welcome bonus for your business's first transaction.",
+  "merchant_category_groceries": "Groceries",
+  "merchant_category_butcher": "Butcher",
+  "merchant_category_sweets": "Sweets",
+  "merchant_category_dairy": "Dairy",
+  "merchant_category_bakery": "Bakery",
+  "merchant_category_food_shop": "Food shop",
+  "merchant_category_wholesale_club": "Wholesale club",
+  "merchant_category_discount_store": "Discount store",
+  "merchant_category_department_store": "Department store",
+  "merchant_category_duty_free": "Duty free",
+  "merchant_category_restaurant": "Restaurant",
+  "merchant_category_bar": "Bar",
+  "merchant_category_fast_food": "Fast food",
+  "merchant_category_off_licence": "Off-licence",
+  "merchant_category_fuel": "Fuel",
+  "merchant_category_car_dealer": "Car dealer",
+  "merchant_category_car_parts": "Car parts",
+  "merchant_category_car_service": "Car service",
+  "merchant_category_parking": "Parking",
+  "merchant_category_car_rental": "Car rental",
+  "merchant_category_van_rental": "Van rental",
+  "merchant_category_tolls": "Tolls",
+  "merchant_category_public_transport": "Public transport",
+  "merchant_category_train": "Train",
+  "merchant_category_taxi": "Taxi",
+  "merchant_category_coach": "Coach",
+  "merchant_category_ferry_and_cruise": "Ferry and cruise",
+  "merchant_category_boat_rental": "Boat rental",
+  "merchant_category_airline": "Airline",
+  "merchant_category_airport": "Airport",
+  "merchant_category_travel_agent": "Travel agent",
+  "merchant_category_transport": "Transport",
+  "merchant_category_hotel": "Hotel",
+  "merchant_category_clothing": "Clothing",
+  "merchant_category_shoes": "Shoes",
+  "merchant_category_electronics": "Electronics",
+  "merchant_category_software": "Software",
+  "merchant_category_music": "Music",
+  "merchant_category_pharmacy": "Pharmacy",
+  "merchant_category_sports_shop": "Sports shop",
+  "merchant_category_books": "Books",
+  "merchant_category_stationery": "Stationery",
+  "merchant_category_toys_and_games": "Toys and games",
+  "merchant_category_gifts": "Gifts",
+  "merchant_category_cosmetics": "Cosmetics",
+  "merchant_category_florist": "Florist",
+  "merchant_category_pet_shop": "Pet shop",
+  "merchant_category_shop": "Shop",
+  "merchant_category_home_improvement": "Home improvement",
+  "merchant_category_building_supplies": "Building supplies",
+  "merchant_category_hardware": "Hardware",
+  "merchant_category_garden_centre": "Garden centre",
+  "merchant_category_furniture": "Furniture",
+  "merchant_category_appliances": "Appliances",
+  "merchant_category_mail_order": "Mail order",
+  "merchant_category_digital_media": "Digital media",
+  "merchant_category_games": "Games",
+  "merchant_category_apps": "Apps",
+  "merchant_category_digital_goods": "Digital goods",
+  "merchant_category_phone_and_internet": "Phone and internet",
+  "merchant_category_online_services": "Online services",
+  "merchant_category_tv_and_streaming": "TV and streaming",
+  "merchant_category_utilities": "Utilities",
+  "merchant_category_insurance": "Insurance",
+  "merchant_category_dry_cleaning": "Dry cleaning",
+  "merchant_category_hairdresser": "Hairdresser",
+  "merchant_category_spa": "Spa",
+  "merchant_category_personal_services": "Personal services",
+  "merchant_category_advertising": "Advertising",
+  "merchant_category_it_services": "IT services",
+  "merchant_category_professional_services": "Professional services",
+  "merchant_category_cash_withdrawal": "Cash withdrawal",
+  "merchant_category_financial_services": "Financial services",
+  "merchant_category_prepaid_top_up": "Prepaid top-up",
+  "merchant_category_doctor": "Doctor",
+  "merchant_category_dentist": "Dentist",
+  "merchant_category_optician": "Optician",
+  "merchant_category_podiatrist": "Podiatrist",
+  "merchant_category_hospital": "Hospital",
+  "merchant_category_health_services": "Health services",
+  "merchant_category_medical_lab": "Medical lab",
+  "merchant_category_school": "School",
+  "merchant_category_university": "University",
+  "merchant_category_correspondence_school": "Correspondence school",
+  "merchant_category_education": "Education",
+  "merchant_category_childcare": "Childcare",
+  "merchant_category_cinema": "Cinema",
+  "merchant_category_film_rental": "Film rental",
+  "merchant_category_dance": "Dance",
+  "merchant_category_theatre_and_events": "Theatre and events",
+  "merchant_category_live_music": "Live music",
+  "merchant_category_snooker_and_pool": "Snooker and pool",
+  "merchant_category_bowling": "Bowling",
+  "merchant_category_sports_events": "Sports events",
+  "merchant_category_tourist_attraction": "Tourist attraction",
+  "merchant_category_golf": "Golf",
+  "merchant_category_games_arcade": "Games arcade",
+  "merchant_category_betting": "Betting",
+  "merchant_category_amusement_park": "Amusement park",
+  "merchant_category_members_club": "Members club",
+  "merchant_category_aquarium_and_zoo": "Aquarium and zoo",
+  "merchant_category_recreation": "Recreation",
+  "merchant_category_charity": "Charity",
+  "merchant_category_clubs_and_associations": "Clubs and associations",
+  "merchant_category_religious_organisation": "Religious organisation",
+  "merchant_category_court_fees": "Court fees",
+  "merchant_category_fines": "Fines",
+  "merchant_category_tax": "Tax",
+  "merchant_category_government_services": "Government services",
+  "merchant_category_post_office": "Post office"
 }
