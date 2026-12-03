@@ -325,7 +325,7 @@
       }
     }
   },
-  "unlock_org_default_name": "this organization",
+  "unlock_org_default_name": "this organisation",
   "unlock_org_action_choose_another": "Choose another account",
   "unlock_error_passkey_unfinished": "Passkey verification did not finish. Please try again.",
   "unlock_message_verified": "Taking you to your account…",
@@ -417,7 +417,7 @@
   "onboarding_entity_type_trust": "Trust",
   "onboarding_entity_type_private_foundation": "Private foundation",
   "onboarding_entity_type_charity": "Charity",
-  "onboarding_entity_type_nonprofit_organization": "Nonprofit organization",
+  "onboarding_entity_type_nonprofit_organization": "Nonprofit organisation",
   "signup_meta_title": "Create your account",
   "signup_title": "Open an account",
   "signup_progress_aria_label": "Sign-up progress",
@@ -492,7 +492,7 @@
   "signup_personal_details_error_pick_country": "Please pick a country from the list.",
   "signup_personal_verify_email_meta_title": "Verify your email",
   "signup_personal_verify_email_title": "Verify your email",
-  "signup_personal_verify_email_message": "Add the verification code send to your email address <strong>{email}</strong>.",
+  "signup_personal_verify_email_message": "Add the verification code sent to your email address <strong>{email}</strong>.",
   "@signup_personal_verify_email_message": {
     "placeholders": {
       "email": {
@@ -1918,9 +1918,9 @@
   "tx_detail_type_euro_withdrawal": "Euro withdrawal",
   "tx_detail_type_euro_deposit": "Euro deposit",
   "tx_detail_type_card_payment": "Card payment",
-  "tx_detail_type_card_authorization_reversal": "Card authorization reversal",
+  "tx_detail_type_card_authorization_reversal": "Card authorisation reversal",
   "tx_detail_type_card_transaction_refund": "Card transaction refund",
-  "tx_detail_type_card_authorization_release": "Card authorization release",
+  "tx_detail_type_card_authorization_release": "Card authorisation release",
   "tx_detail_type_card_declined": "Card declined",
   "tx_detail_type_card_settlement_confirmed": "Card settlement confirmed",
   "tx_detail_type_card_creation_fee": "Card creation fee",
@@ -4559,8 +4559,8 @@
     }
   },
   "euro_conversion_summary_estimate_note": "The final Euro amount may change slightly based on the exchange rate when you authenticate and confirm.",
-  "euro_conversion_authorization_title": "One-time authorization",
-  "euro_conversion_authorization_message": "This authorization applies only to this conversion. It does not enable automatic conversion for future deposits.",
+  "euro_conversion_authorization_title": "One-time authorisation",
+  "euro_conversion_authorization_message": "This authorisation applies only to this conversion. It does not enable automatic conversion for future deposits.",
   "euro_conversion_action_confirm": "Confirm and convert to euros",
   "euro_conversion_challenge_title": "Verify this conversion",
   "euro_conversion_challenge_message_passkey": "Use your passkey to give permission for this one-time Bitcoin to Euro conversion.",
@@ -4579,7 +4579,7 @@
   "euro_conversion_processing_title_waiting": "Another conversion is in progress",
   "euro_conversion_processing_title": "Converting your Bitcoin",
   "euro_conversion_processing_message_waiting": "Please wait while it completes. Your Bitcoin for this conversion remains safe and has not moved.",
-  "euro_conversion_processing_message": "Your authorization was accepted. We’re converting {sats} sats and crediting your Euro account.",
+  "euro_conversion_processing_message": "Your authorisation was accepted. We’re converting {sats} sats and crediting your Euro account.",
   "@euro_conversion_processing_message": {
     "placeholders": {
       "sats": {
@@ -4608,7 +4608,7 @@
   },
   "euro_conversion_action_open_euro_account": "Open my Euro account",
   "euro_conversion_future_title": "For future deposits",
-  "euro_conversion_future_message": "Open Add funds → Euro and enable auto-swap when prompted. After you authorize it with SCA, future Bitcoin deposits can automatically fund your Euro account.",
+  "euro_conversion_future_message": "Open Add funds → Euro and enable auto-swap when prompted. After you authorise it with SCA, future Bitcoin deposits can automatically fund your Euro account.",
   "euro_conversion_action_switch_account": "Log in with another account",
   "euro_conversion_action_refresh_balance": "Refresh Euro balance",
   "euro_conversion_action_contact_support": "Contact Bringin support",
@@ -7603,7 +7603,7 @@
   "settings_menu_wallet_security": "Wallet security",
   "settings_menu_tax_needed": "Needed",
   "settings_menu_community": "Bringin community",
-  "settings_menu_feedback": "Feedbacks",
+  "settings_menu_feedback": "Feedback",
   "settings_menu_support": "Customer support",
   "settings_menu_logging_out": "Logging out…",
   "settings_menu_logout": "Logout",
@@ -7668,7 +7668,7 @@
   "settings_company_entity_type_trust": "Trust",
   "settings_company_entity_type_private_foundation": "Private foundation",
   "settings_company_entity_type_charity": "Charity",
-  "settings_company_entity_type_nonprofit_organization": "Nonprofit organization",
+  "settings_company_entity_type_nonprofit_organization": "Nonprofit organisation",
   "settings_company_role_primary_owner": "Primary owner",
   "settings_company_role_owner": "Owner",
   "settings_company_role_admin": "Admin",
@@ -8354,9 +8354,9 @@
   "bff_please_sign_in_again": "Please sign in again.",
   "bff_switch_to_your_personal_account_before_opening": "Switch to your personal account before opening a business account.",
   "bff_a_business_account_is_already_linked_to": "A business account is already linked to this login.",
-  "bff_no_organization_verification_is_pending": "No organization verification is pending.",
+  "bff_no_organization_verification_is_pending": "No organisation verification is pending.",
   "bff_missing_target_entity": "Missing target entity.",
-  "bff_you_cannot_access_that_organization": "You cannot access that organization.",
+  "bff_you_cannot_access_that_organization": "You cannot access that organisation.",
   "bff_this_link_is_incomplete": "This link is incomplete.",
   "bff_member_verification_is_not_available_yet": "Member verification is not available yet.",
   "bff_no_business_is_active": "No business is active.",
