@@ -370,7 +370,7 @@
   "setup_passkey_status_preparing": "Preparing secure verification…",
   "setup_passkey_status_waiting": "Waiting for signature… Follow the prompt from your device.",
   "setup_passkey_action_waiting": "Waiting for signature…",
-  "setup_passkey_action_setup": "Setup passkey",
+  "setup_passkey_action_setup": "Set up passkey",
   "setup_passkey_action_try_another_way": "Try another way",
   "setup_passkey_action_back_to_home": "Back to home",
   "setup_passkey_action_home": "Home",
@@ -439,7 +439,7 @@
   "signup_password_placeholder": "Your password",
   "signup_confirm_password_label": "Confirm password",
   "signup_confirm_password_placeholder": "Confirm password",
-  "signup_error_password_mismatch": "Passwords do not match",
+  "signup_error_password_mismatch": "Passwords do not match.",
   "signup_code_label": "Enter code",
   "signup_code_hint": "Enter the 6-digit code to continue.",
   "signup_account_title": "Create your account",
@@ -542,7 +542,7 @@
   "signup_business_invite_action_go_to_account": "Go to my account",
   "signup_documents_meta_title": "Documents verification",
   "signup_documents_title": "Documents verification",
-  "signup_documents_message": "You are almost there, next you have to upload the relevant documents for verification. Continue to finish the identification process (usually takes less than 5 minutes) to start using Bringin.",
+  "signup_documents_message": "You are almost there. Next, you have to upload the relevant documents for verification. Continue to finish the identification process (usually takes less than 5 minutes) to start using Bringin.",
   "signup_documents_opened_message": "Verification opened in a new tab. Complete it there and return here — we’ll continue when the backend confirms submission.",
   "signup_documents_action_starting": "Starting…",
   "signup_documents_action_open_again": "Open verification again",
@@ -609,7 +609,7 @@
   "request_invite_progress_aria_label": "Request progress",
   "request_invite_action_book_demo": "Book a demo call",
   "request_invite_marketing_title": "Banking meets Bitcoin, for your business",
-  "request_invite_marketing_lead": "Early access is limited to the first 50 businesses, opening Thursday 5 November. Complete the set-up fee to confirm your slot, and we’ll invite you to verify your business in the next few days — so your account is ready on launch day.",
+  "request_invite_marketing_lead": "Early access is limited to the first 50 businesses, opening Thursday 5 November. Complete the setup fee to confirm your slot, and we’ll invite you to verify your business in the next few days — so your account is ready on launch day.",
   "request_invite_marketing_compliance_message": "Bringin is built on infrastructure provided by Lightspark Payments Europe AS, a MiCA-authorised crypto-asset service provider.",
   "request_invite_marketing_access_kicker": "How to get access",
   "request_invite_marketing_step_request_title": "Request an invite.",
@@ -1322,14 +1322,14 @@
   "validation_city_length": "City must be 1–40 characters.",
   "validation_postal_code_length": "Postal code must be 1–20 characters.",
   "validation_region_state_length": "Region/State must be 3–80 characters.",
-  "validation_iban_empty": "IBAN can’t be empty",
-  "validation_iban_invalid": "This IBAN is not valid",
-  "validation_bic_empty": "BIC can’t be empty",
-  "validation_bic_invalid": "This BIC is not valid",
-  "validation_beneficiary_label_empty": "Label can’t be empty",
+  "validation_iban_empty": "IBAN can’t be empty.",
+  "validation_iban_invalid": "This IBAN is not valid.",
+  "validation_bic_empty": "BIC can’t be empty.",
+  "validation_bic_invalid": "This BIC is not valid.",
+  "validation_beneficiary_label_empty": "Label can’t be empty.",
   "validation_account_holder_name_length": "Account holder name must be 2–100 characters.",
-  "validation_send_reference_length": "Label must be within 5-15 characters",
-  "validation_send_reference_charset": "Label must contain only alphanumeric characters",
+  "validation_send_reference_length": "Label must be 5–15 characters.",
+  "validation_send_reference_charset": "Label must contain only alphanumeric characters.",
   "validation_field_first_name": "First name",
   "validation_field_last_name": "Last name",
   "validation_field_registered_country": "Registered country",
@@ -1928,7 +1928,7 @@
   "tx_detail_type_welcome_cashback": "Welcome cashback",
   "tx_detail_type_welcome_bonus": "Welcome bonus",
   "tx_detail_type_exchange_rate_change": "Exchange rate change",
-  "tx_detail_type_top_up": "Top up",
+  "tx_detail_type_top_up": "Top-up",
   "tx_detail_type_bitcoin_to_euro_swap": "Bitcoin to Euro swap",
   "tx_detail_type_sold_asset": "Sold {asset}",
   "@tx_detail_type_sold_asset": {
@@ -1977,7 +1977,7 @@
   "tx_status_expired": "Expired",
   "tx_status_on_hold": "On hold",
   "tx_status_declined": "Declined",
-  "tx_status_need_action": "Need action",
+  "tx_status_need_action": "Needs action",
   "tx_stage_waiting_for_bitcoin": "Waiting for your Bitcoin",
   "tx_stage_waiting_for_network": "Waiting for network confirmation",
   "tx_stage_waiting_for_rest": "Waiting for the rest of your Bitcoin",
@@ -2202,7 +2202,7 @@
   "transaction_resume_lightning_amount_label": "Withdrawable amount",
   "transaction_lightning_destination_wrong_flow": "This transaction doesn’t need a new Lightning destination. Go back to see what it needs.",
   "transaction_lightning_destination_over_cap_title": "Send on-chain instead",
-  "transaction_lightning_destination_over_cap_message": "This transfer is above the €1,000 Lightning limit set by EU Travel Rule. Share a Bitcoin address and we’ll finish it on-chain.",
+  "transaction_lightning_destination_over_cap_message": "This transfer is above the €1,000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll finish it on-chain.",
   "transaction_lightning_destination_action_continue_onchain": "Continue on-chain",
   "transaction_lightning_destination_action_send": "Send Bitcoin",
   "transaction_lightning_destination_input_label": "Lightning invoice or address",
@@ -2272,7 +2272,7 @@
   "transaction_rescue_onchain_wrong_flow": "There is no held Bitcoin to recover on this transaction. Go back to see what it needs.",
   "transaction_rescue_onchain_error_refund_pending": "Your Lightning payment is still being refunded. Please try again in a moment.",
   "transaction_rescue_onchain_blocked_title": "Lightning transfer blocked",
-  "transaction_rescue_onchain_blocked_message": "The amount is above the €1,000 Lightning limit set by EU Travel Rule. Share a Bitcoin address and we’ll send your Bitcoin on-chain instead — one verification code away.",
+  "transaction_rescue_onchain_blocked_message": "The amount is above the €1,000 Lightning limit set by the EU Travel Rule. Share a Bitcoin address and we’ll send your Bitcoin on-chain instead — one verification code away.",
   "transaction_rescue_onchain_input_label": "Bitcoin address",
   "transaction_rescue_onchain_input_placeholder": "Paste a Bitcoin address",
   "transaction_rescue_onchain_hint": "Use an address from a wallet you control. We’ll add it to your whitelist.",
@@ -2361,7 +2361,7 @@
   "action_needed_kyc_paused_subtitle": "Contact support to restore it",
   "action_needed_kyc_rejected_support_subtitle": "Contact support to continue",
   "action_needed_kyc_rejected_resubmit_subtitle": "Check the details and resubmit",
-  "action_needed_kyc_open_subtitle": "Takes a few minutes. Your account keeps working meanwhile",
+  "action_needed_kyc_open_subtitle": "Takes a few minutes. Your account keeps working meanwhile.",
   "action_needed_kyc_deadline_subtitle": "Please complete it by {deadline}",
   "@action_needed_kyc_deadline_subtitle": {
     "placeholders": {
@@ -2631,13 +2631,13 @@
     }
   },
   "third_party_declaration_incoming_title": "Who sent these funds?",
-  "third_party_declaration_incoming_message": "EU Travel Rule requires the sender’s details when the wallet isn’t yours. We only use them for this compliance check.",
+  "third_party_declaration_incoming_message": "The EU Travel Rule requires the sender’s details when the wallet isn’t yours. We only use them for this compliance check.",
   "third_party_declaration_incoming_kind_label": "Who is the sender?",
   "third_party_declaration_incoming_error_kind": "Choose whether the sender is an individual or a company.",
   "third_party_declaration_incoming_error_date_of_birth": "Enter the sender’s date of birth.",
   "third_party_declaration_incoming_action_submit": "Submit",
   "third_party_declaration_outgoing_title": "Who owns this wallet?",
-  "third_party_declaration_outgoing_message": "EU Travel Rule requires the owner’s details when the wallet isn’t yours. We only use them for this compliance check.",
+  "third_party_declaration_outgoing_message": "The EU Travel Rule requires the owner’s details when the wallet isn’t yours. We only use them for this compliance check.",
   "third_party_declaration_outgoing_kind_label": "Who owns this wallet?",
   "third_party_declaration_outgoing_error_kind": "Choose whether the owner is an individual or a company.",
   "third_party_declaration_outgoing_error_date_of_birth": "Enter the owner’s date of birth.",
@@ -2953,7 +2953,7 @@
     }
   },
   "wallet_setup_error_not_available": "The Bitcoin wallet isn’t available for this account yet.",
-  "wallet_setup_error_expired": "This set-up expired before it was finished. Start again: it takes a minute.",
+  "wallet_setup_error_expired": "This setup expired before it was finished. Start again: it takes a minute.",
   "wallet_setup_error_restart": "Your wallet could not be activated. Start setup again.",
   "wallet_setup_error_resume_finalize": "Your wallet was already created. Activate it to finish: it keeps the same address.",
   "wallet_setup_error_support_required": "Your wallet was created but couldn’t be activated. Contact {email} and we’ll finish it with you. Don’t start a new wallet.",
@@ -2965,7 +2965,7 @@
       }
     }
   },
-  "wallet_setup_error_other_step": "Your wallet set-up is at a different step. Reload the page to continue where you left off.",
+  "wallet_setup_error_other_step": "Your wallet setup is at a different step. Reload the page to continue where you left off.",
   "wallet_setup_error_server_down": "Something went wrong on our side, so nothing changed. Try again in a minute. If it keeps happening, contact {email}.",
   "@wallet_setup_error_server_down": {
     "placeholders": {
@@ -3389,7 +3389,7 @@
   "wallet_activate_loading_label": "Checking your wallet",
   "wallet_activate_verify_heading": "Verify to activate your wallet",
   "wallet_activate_action_back_to_wallet": "Back to your Bitcoin wallet",
-  "wallet_activate_leave_title": "Leave set-up?",
+  "wallet_activate_leave_title": "Leave setup?",
   "wallet_activate_action_leave": "Leave",
   "wallet_activate_action_keep_going": "Keep going",
   "wallet_activate_leave_message": "Your progress is saved. You can continue from your Bitcoin wallet.",
@@ -4759,7 +4759,7 @@
     }
   },
   "card_refund_success_message_btc_pending": "Your refund is on its way back onto your card as Bitcoin.",
-  "card_refund_success_message_btc": "{amount} are now back on your card.",
+  "card_refund_success_message_btc": "{amount} is now back on your card.",
   "@card_refund_success_message_btc": {
     "placeholders": {
       "amount": {
@@ -4855,7 +4855,7 @@
   "sell_to_bank_lightning_address_label": "Lightning address",
   "sell_to_bank_lightning_copy_label": "Lightning address",
   "sell_to_bank_lightning_qr_label": "Lightning address QR code",
-  "sell_to_bank_lightning_travel_rule": "You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €990 per transaction under EU Travel Rule.",
+  "sell_to_bank_lightning_travel_rule": "You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €990 per transaction under the EU Travel Rule.",
   "sell_to_bank_lightning_loading_label": "Setting up Lightning",
   "sell_to_bank_lightning_failed_notice": "Lightning isn’t ready for this connection yet. Use the on-chain address, or tap to retry.",
   "sell_to_bank_rail_subcopy": "Scan QR or copy address to your source wallet to complete the transaction.",
@@ -5495,7 +5495,7 @@
   "add_funds_sandbox_error_sender_name_too_long": "Sender name must be 70 characters or fewer.",
   "add_funds_sandbox_error_reference_too_long": "Reference must be 129 characters or fewer.",
   "add_funds_sandbox_error_payment_type": "Choose SEPA or SEPA Instant.",
-  "add_funds_sandbox_error_sender_name_empty": "Sender name can’t be empty",
+  "add_funds_sandbox_error_sender_name_empty": "Sender name can’t be empty.",
   "add_funds_sandbox_flow_third_party": "Someone else",
   "add_funds_sandbox_flow_sanctioned": "Sanctioned",
   "add_funds_sandbox_flow_own": "You",
@@ -5578,7 +5578,7 @@
   "add_funds_loading_address": "Getting your deposit address…",
   "add_funds_error_details": "Could not load your deposit details.",
   "add_funds_travel_rule_onchain": "You’ll be required to declare the source of funds once the deposit is received. Deposits above €1,000 are not permitted from wallets owned by another individual or company.",
-  "add_funds_travel_rule_lightning": "You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €990 per transaction under EU Travel Rule.",
+  "add_funds_travel_rule_lightning": "You’ll be required to declare the source of funds once the deposit is received. Lightning deposits are capped at €990 per transaction under the EU Travel Rule.",
   "add_funds_invoice_sats": "{sats} sats",
   "@add_funds_invoice_sats": {
     "placeholders": {
@@ -5730,7 +5730,7 @@
     }
   },
   "swap_fee_sentence_none": "No fee on the transaction.",
-  "swap_fee_sentence_percent": "We charge {percent}% fee on the transaction.",
+  "swap_fee_sentence_percent": "We charge a {percent}% fee on the transaction.",
   "@swap_fee_sentence_percent": {
     "placeholders": {
       "percent": {
@@ -5948,7 +5948,7 @@
       }
     }
   },
-  "send_amount_error_minimum": "Minimum withdrawal amount is {min}",
+  "send_amount_error_minimum": "Minimum withdrawal amount is {min}.",
   "@send_amount_error_minimum": {
     "placeholders": {
       "min": {
@@ -6040,7 +6040,7 @@
     }
   },
   "send_select_title": "Select or add a beneficiary",
-  "send_list_error": "Failed to load beneficiaries",
+  "send_list_error": "Failed to load beneficiaries.",
   "send_list_empty": "No beneficiaries added yet.",
   "send_list_aria": "Choose a beneficiary",
   "send_upgrade_note": "To pay {name}, <link>upgrade</link> your Euro account first.",
@@ -6137,8 +6137,8 @@
   "connect_success_action_view": "View connection",
   "connect_meta_title": "Connect · Bringin",
   "connect_subtitle": "Send euros — Bitcoin lands in your wallet, send Bitcoin — euros land in your bank. Automatically. At market rate. No steps in between.",
-  "connect_buy_card_message": "Link any of your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.",
-  "connect_sell_card_message": "Link any of your bank account to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.",
+  "connect_buy_card_message": "Link any of your Bitcoin wallets to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as BTC in your wallet.",
+  "connect_sell_card_message": "Link any of your bank accounts to get a dedicated Bitcoin address. Send BTC from any wallet — funds arrive instantly as euros in your account.",
   "connect_paused_banner_title": "Re-enable paused connections",
   "connect_paused_banner_message": "Due to new Travel Rule requirements, we had to pause some of your existing connections. You can now re-enable them from this tab.\n\nWhen you re-enable a connection, we’ll issue fresh details where required: a new vIBAN for Buy connections, or a new Bitcoin deposit address for on-chain Sell connections.\n\nYour destination stays the same — your connected wallet or bank account will not change.",
   "connect_list_loading_label": "Loading your connections",
@@ -6189,7 +6189,7 @@
   "connect_wallet_label_hint": "Between 2 and 30 characters.",
   "connect_wallet_action_add": "Add wallet",
   "connect_new_sell_meta_title": "Sell connection · Bringin",
-  "connect_new_sell_title": "Setup a sell connection",
+  "connect_new_sell_title": "Set up a sell connection",
   "connect_new_sell_intro": "Link your bank account to get a dedicated Bitcoin address. Send Bitcoin from any wallet — funds arrive instantly as euros in your account.",
   "connect_new_sell_handle_hint": "Claim a unique Lightning address for your bank. We recommend including your bank name for clarity (e.g. yourname_bankname).",
   "connect_new_sell_bank_note_existing": "There are existing connections with this bank.",
@@ -6229,7 +6229,7 @@
   "connect_new_sell_banks_empty": "No bank accounts yet.",
   "connect_new_sell_action_add_bank": "Add a bank account",
   "connect_new_buy_meta_title": "Buy connection · Bringin",
-  "connect_new_buy_title": "Setup a buy connection",
+  "connect_new_buy_title": "Set up a buy connection",
   "connect_new_buy_intro": "Link your Bitcoin wallet to get a dedicated vIBAN. Send euros from any bank — funds arrive instantly as Bitcoin in your wallet.",
   "connect_new_buy_error_wallet_exists": "A connection already exists for this wallet.",
   "connect_new_buy_verify_title": "Verify buy connection",
@@ -6707,8 +6707,8 @@
   "settings_passkeys_setup_subtitle": "Use Face ID, Touch ID, fingerprint, or device PIN to secure your account.",
   "settings_passkeys_setup_status_waiting": "Waiting for signature… Follow the prompt from your device.",
   "settings_passkeys_setup_status_preparing": "Preparing secure verification…",
-  "settings_passkeys_setup_status_ready": "Choose Setup passkey when you’re ready to verify with this device.",
-  "settings_passkeys_setup_action": "Setup passkey",
+  "settings_passkeys_setup_status_ready": "Choose “Set up passkey” when you’re ready to verify with this device.",
+  "settings_passkeys_setup_action": "Set up passkey",
   "settings_passkeys_success_title": "Passkey enabled",
   "settings_passkeys_success_message": "You can now use your device to verify sign-ins and sensitive actions.",
   "settings_passkeys_success_default_error_title": "We couldn’t make your passkey the default",
@@ -7606,7 +7606,7 @@
   "settings_menu_feedback": "Feedback",
   "settings_menu_support": "Customer support",
   "settings_menu_logging_out": "Logging out…",
-  "settings_menu_logout": "Logout",
+  "settings_menu_logout": "Log out",
   "settings_company_details_title": "Company details",
   "settings_kyc_limits_title": "KYC and limits",
   "settings_auto_declaration_title": "Auto declaration",
