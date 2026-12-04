@@ -3305,6 +3305,7 @@ declare const messages: {
   readonly "send_amount_recipient_receives": "Recipient receives"
   readonly "send_fees_label": "Fees (SEPA)"
   readonly "send_fees_loading_aria": "Loading fees"
+  readonly "send_fees_load_error": "We couldn’t load the fee."
   readonly "send_total_label": "Total payable"
   readonly "send_trust_title": "Verify to trust this account"
   readonly "send_edit_title": "Edit beneficiary details"

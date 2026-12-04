@@ -3305,6 +3305,7 @@ const messages = Object.freeze({
   "send_amount_recipient_receives": "[Ŕéçîþîéñţ ŕéçéîṽéš ·······]",
   "send_fees_label": "[Ƒééš (ŠÉÞÅ) ····]",
   "send_fees_loading_aria": "[Ļöåðîñĝ ƒééš ·····]",
+  "send_fees_load_error": "[Ŵé çöûļðñ’ţ ļöåð ţĥé ƒéé. ·········]",
   "send_total_label": "[Ţöţåļ þåýåƀļé ·····]",
   "send_trust_title": "[Ṽéŕîƒý ţö ţŕûšţ ţĥîš åççöûñţ ··········]",
   "send_edit_title": "[Éðîţ ƀéñéƒîçîåŕý ðéţåîļš ·········]",

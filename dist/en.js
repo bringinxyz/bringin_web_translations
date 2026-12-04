@@ -3305,6 +3305,7 @@ const messages = Object.freeze({
   "send_amount_recipient_receives": "Recipient receives",
   "send_fees_label": "Fees (SEPA)",
   "send_fees_loading_aria": "Loading fees",
+  "send_fees_load_error": "We couldn’t load the fee.",
   "send_total_label": "Total payable",
   "send_trust_title": "Verify to trust this account",
   "send_edit_title": "Edit beneficiary details",
