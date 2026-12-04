@@ -33,7 +33,6 @@
   "login_password_placeholder": "Your password",
   "login_action_forgot_password": "Forgot password?",
   "login_action_sign_in": "Sign in",
-  "login_action_use_email_code": "Sign in with an email code instead",
   "login_action_open_account": "New here? Open a free account",
   "login_error_sign_in_again": "Something went wrong. Please sign in again.",
   "login_code_label": "Enter code",
@@ -80,24 +79,6 @@
       }
     }
   },
-  "login_email_code_title": "Sign in with an email code",
-  "login_email_code_title_check_inbox": "Check your inbox",
-  "login_email_code_message": "We’ll email you a one-time code. No password needed.",
-  "login_email_code_message_check_inbox": "Enter the 6-digit code we sent to {email}.",
-  "@login_email_code_message_check_inbox": {
-    "placeholders": {
-      "email": {
-        "type": "String",
-        "example": "you@example.com"
-      }
-    }
-  },
-  "login_email_code_notice_resent": "We sent a new code.",
-  "login_email_code_new_to_bringin": "New to Bringin?",
-  "login_email_code_action_open_account": "Open a free account",
-  "login_email_code_action_send": "Email me a code",
-  "login_email_code_action_use_different_email": "Use a different email",
-  "login_email_code_action_use_password": "Sign in with your password instead",
   "login_two_factor_title": "Two-step verification",
   "login_two_factor_title_passkey": "Verify with your passkey",
   "login_two_factor_message_waiting": "Waiting for signature… Follow the prompt from your device.",
@@ -2714,7 +2695,7 @@
   "referral_tx_welcome_bonus": "Welcome bonus",
   "referral_tx_subtype_reward": "Reward",
   "referral_tx_subtype_bonus": "Bonus",
-  "referral_tx_why_referral_reward": "You earned this reward because a friend you invited reached a step.",
+  "referral_tx_why_referral_reward": "You earned this reward from a friend you invited.",
   "referral_tx_why_welcome_cashback": "We’ve refunded the fee on your first transaction, as promised when you joined with an invite.",
   "referral_tx_why_welcome_bonus": "This is your welcome bonus for your business’s first transaction.",
   "merchant_category_groceries": "Groceries",
@@ -4953,17 +4934,7 @@
   "buy_bitcoin_usdc_receive_label": "You buy",
   "buy_bitcoin_fee_transaction_included": "Transaction fees (included)",
   "buy_bitcoin_fee_network": "Network fees",
-  "buy_bitcoin_fee_network_pending": "Calculated when withdrawing",
   "buy_bitcoin_fee_total": "Total payable",
-  "buy_bitcoin_usdc_estimate_note": "Your USDC estimate is before network fees. We’ll send it on {network}.",
-  "@buy_bitcoin_usdc_estimate_note": {
-    "placeholders": {
-      "network": {
-        "type": "String",
-        "example": "x"
-      }
-    }
-  },
   "buy_bitcoin_usdc_network_fallback": "your selected network",
   "buy_bitcoin_usdc_solana_notice": "Solana buys must stay below €1 000. Use Ethereum or Polygon for larger purchases.",
   "buy_bitcoin_reference_label": "Reference",
@@ -5137,7 +5108,6 @@
   "buy_bitcoin_receive_label": "You receive",
   "buy_bitcoin_amount_placeholder_btc": "0,00000000",
   "buy_bitcoin_fee_transaction": "Transaction fees",
-  "buy_bitcoin_fee_network_loading": "Calculating network fees",
   "buy_bitcoin_reference_placeholder": "From Bringin account",
   "buy_bitcoin_action_buy": "Buy Bitcoin",
   "buy_bitcoin_add_error_address": "Enter a valid Bitcoin address or Lightning address.",
@@ -7490,9 +7460,9 @@
   "wallet_spark_error_package_unsupported": "The wallet provider returned a transfer package this app cannot sign. Please try again.",
   "wallet_spark_error_signer_unavailable": "The Lightning signer could not be started. Check your connection and try again.",
   "wallet_spark_error_signing_failed": "Signing the Lightning payment failed. Please try again.",
-  "referral_menu_title": "Refer and earn Bitcoin",
+  "referral_menu_title": "Refer and earn",
   "referral_menu_hint": "Up to {amount}",
-  "referral_page_title": "Refer and earn Bitcoin",
+  "referral_page_title": "Refer and earn",
   "referral_page_hero_title": "Earn up to {amount} per friend",
   "referral_page_hero_subtitle": "Your friend gets their first transaction fee back, up to {cap}.",
   "referral_page_step_kyc": "{amount} when they pass KYC",
@@ -7511,9 +7481,9 @@
   "referral_share_message": "Join me on Bringin and get your first transaction fee back, up to {cap}. Sign up with my link: {url}",
   "referral_stats_friends_joined": "Friends joined",
   "referral_stats_earned": "Earned",
-  "referral_stats_under_review": "Under review",
+  "referral_stats_under_review": "Pending",
   "referral_friends_title": "Your friends",
-  "referral_friends_empty_title": "No friends yet",
+  "referral_friends_empty_title": "No friends referred so far",
   "referral_friends_empty_body": "Share your link. Friends who sign up with it will show up here.",
   "referral_friends_joined_on": "Joined {date}",
   "referral_friends_waiting_kyc": "Waiting for KYC",
@@ -7538,7 +7508,7 @@
   "referral_rules_destination": "With Bringin Pro, you get the reward in sats in your card balance, at the Bitcoin rate when it’s paid. Without Pro, you get it in euros in your Euro account.",
   "referral_rules_welcome": "Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days, plural, =1{1 day} other{# days}} of verification.",
   "referral_rules_signup": "Your friend must use your link or code when they sign up. Rewards count for {months, plural, =1{1 month} other{# months}} after they join.",
-  "referral_rules_caps": "Up to {count, plural, =1{1 rewarded friend} other{# rewarded friends}} a month. Referring yourself or a second account of yours isn’t allowed and cancels rewards.",
+  "referral_rules_caps": "Up to {count, plural, =1{1 new rewarded friend} other{# new rewarded friends}} a month. Referring yourself or a second account of yours isn’t allowed and cancels rewards.",
   "referral_rules_action_got_it": "Got it",
   "referral_rules_terms": "Full referral terms apply.",
   "referral_rewards_title": "Reward history",
@@ -8388,6 +8358,183 @@
       "fields": {
         "type": "String",
         "example": "city, postalCode"
+      }
+    }
+  },
+  "buy_bitcoin_fee_network_single": "Network fee",
+  "buy_bitcoin_fee_network_single_loading": "Calculating the network fee",
+  "buy_bitcoin_fee_network_about": "about {amount} (≈{euro})",
+  "@buy_bitcoin_fee_network_about": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "6 070 sats"
+      },
+      "euro": {
+        "type": "String",
+        "example": "€4,12"
+      }
+    }
+  },
+  "buy_bitcoin_usdc_fee_taken": "Taken from the USDC when we send",
+  "buy_bitcoin_usdc_receive_calculating": "Calculating what you receive",
+  "buy_bitcoin_usdc_receive_minus_fee": "~{amount} minus the network fee",
+  "@buy_bitcoin_usdc_receive_minus_fee": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "10,75 USDC"
+      }
+    }
+  },
+  "buy_bitcoin_usdc_send_note": "We’ll send your USDC on {network}. The network fee comes out of the USDC we send.",
+  "@buy_bitcoin_usdc_send_note": {
+    "placeholders": {
+      "network": {
+        "type": "String",
+        "example": "Polygon"
+      }
+    }
+  },
+  "onramp_fee_warning_more_than_buy": "The network fee is more than this buy. Try a larger amount.",
+  "onramp_fee_warning_share": "The network fee is {percent}% of this buy. Larger buys lose less to fees.",
+  "@onramp_fee_warning_share": {
+    "placeholders": {
+      "percent": {
+        "type": "String",
+        "example": "9"
+      }
+    }
+  },
+  "signup_verify_email_error_code_expired": "Your code expired. Resend a new one and try again.",
+  "signup_verify_phone_action_change_number": "Use a different number",
+  "signup_verify_phone_change_title": "Use a different number",
+  "signup_verify_phone_change_message": "We’ll send a new code to this number.",
+  "signup_verify_phone_change_submit": "Send code",
+  "bff_onboarding_resend_sms_too_many": "Too many resend attempts. Please try again later or contact support.",
+  "bff_onboarding_resend_sms_failed": "Couldn’t resend the code right now. Try again shortly, or contact support.",
+  "bff_onboarding_resend_email_limit": "Resend limit reached (3 per account). Check your spam folder, or contact support.",
+  "bff_onboarding_resend_email_failed": "Couldn’t resend the code right now. Check your spam folder, or contact support.",
+  "bff_onboarding_change_phone_failed": "Couldn’t change the number right now. Try again shortly, or contact support.",
+  "bff_onramp_usdc_fee_unavailable": "The USDC network fee can’t be estimated yet.",
+  "referral_page_fee_share_subtitle": "Get the fees your friend pays on Bringin for their first {days, plural, =1{1 day} other{# days}}.",
+  "@referral_page_fee_share_subtitle": {
+    "placeholders": {
+      "days": {
+        "type": "num",
+        "example": "90"
+      }
+    }
+  },
+  "referral_page_fee_share_chip_fees": "Their fees",
+  "referral_page_fee_share_chip_window": "For their first {days, plural, =1{1 day} other{# days}}",
+  "@referral_page_fee_share_chip_window": {
+    "placeholders": {
+      "days": {
+        "type": "num",
+        "example": "90"
+      }
+    }
+  },
+  "referral_page_fee_share_chip_cap": "Up to {amount} per friend",
+  "@referral_page_fee_share_chip_cap": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "referral_page_fee_share_footnote": "Paid after each of their buys or sells, once any first-fee refund to your friend is taken off. With Pro, you get it in sats on your card.",
+  "referral_share_code_label_username": "Your code (your username)",
+  "referral_share_code_active_note": "Your code works once your account is {days, plural, =1{1 day} other{# days}} old.",
+  "@referral_share_code_active_note": {
+    "placeholders": {
+      "days": {
+        "type": "num",
+        "example": "90"
+      }
+    }
+  },
+  "referral_friends_fee_share": "{earned} earned · {left} left · until {date}",
+  "@referral_friends_fee_share": {
+    "placeholders": {
+      "earned": {
+        "type": "String",
+        "example": "x"
+      },
+      "left": {
+        "type": "String",
+        "example": "x"
+      },
+      "date": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "referral_friends_fee_share_ended": "{earned} earned",
+  "@referral_friends_fee_share_ended": {
+    "placeholders": {
+      "earned": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "referral_rules_fee_share": "You get the Bringin fees your friend pays on buys and sells for {days, plural, =1{1 day} other{# days}} after they’re verified, up to {cap} per friend. Network fees don’t count.",
+  "@referral_rules_fee_share": {
+    "placeholders": {
+      "days": {
+        "type": "num",
+        "example": "90"
+      },
+      "cap": {
+        "type": "String",
+        "example": "x"
+      }
+    }
+  },
+  "referral_rules_fee_share_destination": "We pay you after each of their transactions. With Bringin Pro, you get it in sats in your card balance, at the Bitcoin rate when it’s paid. Without Pro, you get it in euros in your Euro account.",
+  "referral_rules_welcome_fee_share": "Your friend gets the fee on their first transaction back, up to {cap}, if they transact within {days, plural, =1{1 day} other{# days}} of being verified. You get whatever is left of that first fee, if any.",
+  "@referral_rules_welcome_fee_share": {
+    "placeholders": {
+      "cap": {
+        "type": "String",
+        "example": "x"
+      },
+      "days": {
+        "type": "num",
+        "example": "90"
+      }
+    }
+  },
+  "referral_rules_signup_link": "Your friend must use your link or code when they sign up.",
+  "referral_rules_code_username_age": "Your code is your username, and it works once your account is {days, plural, =1{1 day} other{# days}} old.",
+  "@referral_rules_code_username_age": {
+    "placeholders": {
+      "days": {
+        "type": "num",
+        "example": "90"
+      }
+    }
+  },
+  "referral_rules_code_username": "Your code is your username.",
+  "referral_rules_code_age": "Your code works once your account is {days, plural, =1{1 day} other{# days}} old.",
+  "@referral_rules_code_age": {
+    "placeholders": {
+      "days": {
+        "type": "num",
+        "example": "90"
+      }
+    }
+  },
+  "referral_rewards_for_fee_share": "Fees paid by {name}",
+  "@referral_rewards_for_fee_share": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "x"
       }
     }
   }
