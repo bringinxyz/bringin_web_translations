@@ -83,6 +83,13 @@
   "login_two_factor_title_passkey": "Verify with your passkey",
   "login_two_factor_message_waiting": "Waiting for signature… Follow the prompt from your device.",
   "login_two_factor_message_passkey": "Use Face ID, Touch ID, fingerprint, or device PIN to finish signing in.",
+  "login_trust_title": "Trust this device?",
+  "login_trust_message": "You won’t need to enter a verification code for this device at login. Only trust if this device isn’t shared.",
+  "login_trust_action_trust": "Trust device",
+  "login_trust_action_skip": "No, don’t trust",
+  "login_trust_error_unsupported": "This browser can’t be trusted. You can keep going.",
+  "login_trust_error_failed": "Could not trust this device. You can keep going.",
+  "login_trust_error_not_saved": "This browser couldn’t be trusted. You’ll be asked for the code next time.",
   "login_two_factor_message_totp": "Enter the code from your authenticator app to finish signing in.",
   "login_two_factor_message_sms": "Enter the code from your SMS to finish signing in.",
   "login_two_factor_code_label": "Verification code",
@@ -6687,6 +6694,44 @@
   "settings_devices_this_browser": "This browser",
   "settings_devices_other_devices": "Other devices",
   "settings_devices_only_device": "This is the only device signed in to your account.",
+  "settings_trusted_devices_title": "Trusted devices",
+  "settings_trusted_devices_description": "These browsers skip the verification code when you log in, for 2 days after you trust them. Your password is still needed.",
+  "settings_trusted_devices_loading": "Loading…",
+  "settings_trusted_devices_empty": "No trusted devices. When you log in, you can choose to trust the browser.",
+  "settings_trusted_devices_this_browser": "This browser",
+  "settings_trusted_devices_until": "Trusted until {date}",
+  "@settings_trusted_devices_until": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "3 Dec"
+      }
+    }
+  },
+  "settings_trusted_devices_action_remove": "Remove",
+  "settings_trusted_devices_remove_title": "Remove {device}?",
+  "@settings_trusted_devices_remove_title": {
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Chrome on macOS"
+      }
+    }
+  },
+  "settings_trusted_devices_remove_title_fallback": "Remove this device?",
+  "settings_trusted_devices_remove_body": "This browser will ask for a verification code the next time you log in.",
+  "settings_trusted_devices_removed": "{device} will ask for a code at the next login.",
+  "@settings_trusted_devices_removed": {
+    "placeholders": {
+      "device": {
+        "type": "String",
+        "example": "Chrome on macOS"
+      }
+    }
+  },
+  "settings_trusted_devices_error_load": "Could not load your trusted devices.",
+  "settings_trusted_devices_error_remove": "Could not remove this device. Please try again.",
+  "settings_trusted_devices_error_gone": "This device is no longer trusted.",
   "settings_devices_needs_fresh_login": "To manage your devices, sign in again in this browser.",
   "settings_devices_action_log_in_again": "Sign in again",
   "settings_devices_action_log_out_others": "Sign out of all other devices",
@@ -8313,6 +8358,10 @@
   "bff_enter_your_email_and_password": "Enter your email and password.",
   "bff_complete_verification_to_continue": "Complete verification to continue.",
   "bff_not_signed_in": "Not signed in.",
+  "bff_not_allowed": "Not allowed.",
+  "bff_not_available": "Not available.",
+  "bff_this_browser_cant_be_trusted": "This browser can’t be trusted.",
+  "bff_choose_a_device": "Choose a device.",
   "bff_enter_the_code_from_your_email": "Enter the code from your email.",
   "bff_first_name_last_name_email_and_password": "First name, last name, email and password are all required.",
   "bff_your_session_has_expired_please_start_again": "Your session has expired. Please start again.",
