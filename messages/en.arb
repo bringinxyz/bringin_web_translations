@@ -79,8 +79,8 @@
       }
     }
   },
-  "login_device_link_title": "Unrecognized device alert!",
-  "login_device_link_message": "Login attempt from an unrecognized device. Please check your email to approve it.",
+  "login_device_link_title": "Unrecognised device",
+  "login_device_link_message": "Sign-in attempt from an unrecognised device. Please check your email to approve it.",
   "login_device_link_status_waiting": "Waiting for approval",
   "login_device_link_resend_prompt": "Didn’t receive an email?",
   "login_device_link_action_resend": "Resend",
@@ -94,7 +94,7 @@
       }
     }
   },
-  "login_device_link_action_back": "Back to login",
+  "login_device_link_action_back": "Back to sign in",
   "login_device_link_declined_title": "This sign-in was declined",
   "login_device_link_declined_message": "The account owner didn’t approve this device.",
   "login_device_link_error_expired": "The approval link expired. Sign in again to get a new one.",
@@ -106,7 +106,7 @@
   "login_two_factor_message_waiting": "Waiting for signature… Follow the prompt from your device.",
   "login_two_factor_message_passkey": "Use Face ID, Touch ID, fingerprint, or device PIN to finish signing in.",
   "login_trust_title": "Trust this device?",
-  "login_trust_message": "You won’t need to enter a verification code for this device at login. Only trust if this device isn’t shared.",
+  "login_trust_message": "You won’t need to enter a verification code on this device when you sign in. Only trust it if this device isn’t shared.",
   "login_trust_action_trust": "Trust device",
   "login_trust_action_skip": "No, don’t trust",
   "login_trust_error_unsupported": "This browser can’t be trusted. You can keep going.",
@@ -179,7 +179,7 @@
   },
   "approve_device_block_point_logged_out": "You’ll be logged out on every device. Sign in again on a device you use.",
   "approve_device_block_point_hour": "For 1 hour, no new device can sign in to your account.",
-  "approve_device_action_block": "Yes, block and log out",
+  "approve_device_action_block": "Yes, block and sign out",
   "approve_device_action_go_back": "Go back",
   "approve_device_approved_title": "Sign-in approved",
   "approve_device_approved_message": "{device} is now signed in. You can close this page.",
@@ -4966,7 +4966,7 @@
   "sell_to_bank_action_add_beneficiary": "Add a beneficiary",
   "sell_to_bank_processing_badge": "Euro account",
   "sell_to_bank_processing_sending": "Sending money…",
-  "sell_to_bank_processing_euros_on_way": "Your euros are on their way…",
+  "sell_to_bank_processing_euros_on_way": "Your euro transfer is in progress…",
   "sell_to_bank_processing_note": "You can leave this page. Any sender verification needed will appear under Action needed.",
   "sell_to_bank_transaction_link": "Transaction link",
   "sell_to_bank_transaction_id": "Transaction ID",
@@ -6844,9 +6844,9 @@
   "settings_devices_other_devices": "Other devices",
   "settings_devices_only_device": "This is the only device signed in to your account.",
   "settings_trusted_devices_title": "Trusted devices",
-  "settings_trusted_devices_description": "These browsers skip the verification code when you log in, for 2 days after you trust them. Your password is still needed.",
+  "settings_trusted_devices_description": "These browsers skip the verification code when you sign in, for 2 days after you trust them. Your password is still needed.",
   "settings_trusted_devices_loading": "Loading…",
-  "settings_trusted_devices_empty": "No trusted devices. When you log in, you can choose to trust the browser.",
+  "settings_trusted_devices_empty": "No trusted devices. When you sign in, you can choose to trust the browser.",
   "settings_trusted_devices_this_browser": "This browser",
   "settings_trusted_devices_until": "Trusted until {date}",
   "@settings_trusted_devices_until": {
@@ -6868,8 +6868,8 @@
     }
   },
   "settings_trusted_devices_remove_title_fallback": "Remove this device?",
-  "settings_trusted_devices_remove_body": "This browser will ask for a verification code the next time you log in.",
-  "settings_trusted_devices_removed": "{device} will ask for a code at the next login.",
+  "settings_trusted_devices_remove_body": "This browser will ask for a verification code the next time you sign in.",
+  "settings_trusted_devices_removed": "{device} will ask for a code the next time you sign in.",
   "@settings_trusted_devices_removed": {
     "placeholders": {
       "device": {
