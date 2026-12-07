@@ -49,7 +49,7 @@ const messages = Object.freeze({
   "login_device_approval_error_wrong_code_attempts": "That code didn’t work. {count, plural, =1{1 attempt} other{# attempts}} left.",
   "login_device_link_title": "Unrecognized device alert!",
   "login_device_link_message": "Login attempt from an unrecognized device. Please check your email to approve it.",
-  "login_device_link_status_waiting": "Awaiting for approval",
+  "login_device_link_status_waiting": "Waiting for approval",
   "login_device_link_resend_prompt": "Didn’t receive an email?",
   "login_device_link_action_resend": "Resend",
   "login_device_link_resent": "We sent a new email. Use the latest one.",

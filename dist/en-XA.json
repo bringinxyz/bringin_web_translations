@@ -48,7 +48,7 @@
   "login_device_approval_error_wrong_code_attempts": "[Ţĥåţ çöðé ðîðñ’ţ ŵöŕķ. {count,plural,other{# åţţéɱþţš} =1{1 åţţéɱþţ}} ļéƒţ. ··············]",
   "login_device_link_title": "[Ûñŕéçöĝñîžéð ðéṽîçé åļéŕţ! ··········]",
   "login_device_link_message": "[Ļöĝîñ åţţéɱþţ ƒŕöɱ åñ ûñŕéçöĝñîžéð ðéṽîçé. Þļéåšé çĥéçķ ýöûŕ éɱåîļ ţö åþþŕöṽé îţ. ·····························]",
-  "login_device_link_status_waiting": "[Åŵåîţîñĝ ƒöŕ åþþŕöṽåļ ········]",
+  "login_device_link_status_waiting": "[Ŵåîţîñĝ ƒöŕ åþþŕöṽåļ ·······]",
   "login_device_link_resend_prompt": "[Ðîðñ’ţ ŕéçéîṽé åñ éɱåîļ? ·········]",
   "login_device_link_action_resend": "[Ŕéšéñð ···]",
   "login_device_link_resent": "[Ŵé šéñţ å ñéŵ éɱåîļ. Ûšé ţĥé ļåţéšţ öñé. ··············]",

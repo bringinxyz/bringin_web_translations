@@ -49,7 +49,7 @@ declare const messages: {
   readonly "login_device_approval_error_wrong_code_attempts": "That code didn’t work. {count, plural, =1{1 attempt} other{# attempts}} left."
   readonly "login_device_link_title": "Unrecognized device alert!"
   readonly "login_device_link_message": "Login attempt from an unrecognized device. Please check your email to approve it."
-  readonly "login_device_link_status_waiting": "Awaiting for approval"
+  readonly "login_device_link_status_waiting": "Waiting for approval"
   readonly "login_device_link_resend_prompt": "Didn’t receive an email?"
   readonly "login_device_link_action_resend": "Resend"
   readonly "login_device_link_resent": "We sent a new email. Use the latest one."
