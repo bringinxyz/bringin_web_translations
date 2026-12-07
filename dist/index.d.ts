@@ -4,7 +4,7 @@ import type english from './en.js'
 /** English messages with their literal text — use as next-intl's `Messages` type. */
 export type Messages = typeof english
 export type MessageKey = keyof Messages
-export type Locale = "en"
+export type Locale = "en" | "de"
 export type PseudoLocale = "en-XA"
 
 export declare const defaultLocale: "en"

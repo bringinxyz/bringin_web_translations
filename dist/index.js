@@ -4,13 +4,14 @@
 export const defaultLocale = "en"
 
 /** Languages users can choose, English first. */
-export const locales = Object.freeze(["en"])
+export const locales = Object.freeze(["en","de"])
 
 /** Development-only locale that makes untranslated text and tight layouts easy to spot. */
 export const pseudoLocale = "en-XA"
 
 const loaders = {
   "en": () => import('./en.js'),
+  "de": () => import('./de.js'),
   "en-XA": () => import('./en-XA.js'),
 }
 
