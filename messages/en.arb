@@ -1920,6 +1920,22 @@
   "transactions_empty_swaps_body": "Buys, sells and conversions will show up here.",
   "transactions_empty_title": "No transactions yet",
   "transactions_empty_body": "All your transactions will show up here.",
+  "transactions_table_header_description": "Description",
+  "@transactions_table_header_description": {
+    "description": "Transactions table column header."
+  },
+  "transactions_table_header_date_time": "Date & time",
+  "@transactions_table_header_date_time": {
+    "description": "Transactions table column header."
+  },
+  "transactions_table_header_amount": "Amount",
+  "@transactions_table_header_amount": {
+    "description": "Transactions table column header."
+  },
+  "transactions_table_header_status": "Status",
+  "@transactions_table_header_status": {
+    "description": "Transactions table column header."
+  },
   "transactions_group_earlier": "Earlier",
   "tx_asset_bitcoin": "Bitcoin",
   "tx_asset_usdc": "USDC",
@@ -6092,6 +6108,54 @@
   "send_failure_transaction_failed": "Transfer failed",
   "send_meta_title": "Send",
   "send_title": "Send money",
+  "send_source_title": "Send money",
+  "@send_source_title": {
+    "description": "Title of the dialog that asks where the money is sent from."
+  },
+  "send_source_from_label": "From",
+  "@send_source_from_label": {
+    "description": "Send money dialog: the account the money leaves from."
+  },
+  "send_source_from_aria_label": "Send from",
+  "@send_source_from_aria_label": {
+    "description": "Send money dialog: accessible name of the From menu."
+  },
+  "send_source_recipient_label": "Recipient currency",
+  "@send_source_recipient_label": {
+    "description": "Send money dialog (business): what the recipient receives."
+  },
+  "send_source_option_euro_account": "Euro account",
+  "@send_source_option_euro_account": {
+    "description": "Send money dialog option."
+  },
+  "send_source_option_bitcoin_wallet": "Bitcoin wallet",
+  "@send_source_option_bitcoin_wallet": {
+    "description": "Send money dialog option."
+  },
+  "send_source_option_card_balance": "Card balance",
+  "@send_source_option_card_balance": {
+    "description": "Send money dialog option."
+  },
+  "send_source_option_euro": "Euro",
+  "@send_source_option_euro": {
+    "description": "Send money dialog: recipient currency."
+  },
+  "send_source_option_usd": "USD",
+  "@send_source_option_usd": {
+    "description": "Send money dialog: recipient currency."
+  },
+  "send_source_option_bitcoin": "Bitcoin",
+  "@send_source_option_bitcoin": {
+    "description": "Send money dialog: recipient currency."
+  },
+  "send_source_coming_soon": "Coming soon",
+  "@send_source_coming_soon": {
+    "description": "Send money dialog: shown under an option that is not available yet."
+  },
+  "send_source_action_next": "Next",
+  "@send_source_action_next": {
+    "description": "Send money dialog button."
+  },
   "send_subtitle": "Send euros from your Euro account to a bank account.",
   "send_progress_aria": "Send money progress",
   "send_step_recipient": "Recipient",
