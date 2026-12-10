@@ -17,14 +17,21 @@ otherwise have to make again.
 
 ## German (`de`)
 
-**Status: to be decided by the team before the first German pass.**
+Same wording as the mobile app (`bringin_translations`).
 
 | Question                       | Decision                                                                                          |
 | ------------------------------ | ------------------------------------------------------------------------------------------------- |
-| Form of address: _Sie_ or _du_ | _open_ — the web app is for businesses, which suggests _Sie_. Agree with the mobile app's choice. |
-| Business account               | _open_                                                                                            |
-| Payment / transaction          | _open_                                                                                            |
-| Card (debit card)              | _open_                                                                                            |
-| Beneficiary                    | _open_                                                                                            |
-| Standing order / auto-swap     | _open_                                                                                            |
-| Verification (KYC/KYB step)    | _open_                                                                                            |
+| Form of address: _Sie_ or _du_ | Always _du_ (dein, dir, dich, informal imperative).                                               |
+| Business account               | Geschäftskonto                                                                                    |
+| Payment / transaction          | Zahlung / Transaktion                                                                             |
+| Card (debit card)              | Karte                                                                                             |
+| Beneficiary                    | Empfänger (Zahlungen); wirtschaftlich Berechtigter (KYC)                                          |
+| Standing order / auto-swap     | Dauerauftrag / Auto-Swap (Produktbegriff Swap bleibt)                                             |
+| Verification (KYC/KYB step)    | Verifizierung                                                                                     |
+| Euro account → payment account | umwandeln (Wandle … um). Not the English verb “upgrade”.                                          |
+| anyone                         | jeder / von jedem / jeden — not alle / von allen                                                  |
+| Balance                        | Guthaben                                                                                          |
+| Funds (wallet)                 | Guthaben / Bitcoin / Geld. „Mittel“ only for Travel Rule / Mittelherkunft                         |
+| PIN                            | feminine: die PIN, deine PIN                                                                      |
+| Ellipsis                       | typographic `…`, no space before it                                                               |
+| Web UI                         | klicken / Klick. Mobile app: tippen                                                               |
