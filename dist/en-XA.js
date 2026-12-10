@@ -352,6 +352,7 @@ const messages = Object.freeze({
   "signup_consent_message": "[Î åĝŕéé ţö ţĥé <terms>Ţéŕɱš & Çöñðîţîöñš</terms> åñð <privacy>Þŕîṽåçý Þöļîçý</privacy> ···················]",
   "signup_consent_bringin": "[Î åççéþţ Ɓŕîñĝîñ’š <terms>Ţéŕɱš öƒ Šéŕṽîçé</terms> åñð <privacy>Þŕîṽåçý Þöļîçý</privacy>. ····················]",
   "signup_consent_lsp_eu": "[Î åççéþţ ţĥé <terms>ĻŠÞ ÉÛ Ţéŕɱš öƒ Šéŕṽîçé</terms>, <fees>Ƒéé Šçĥéðûļé</fees> åñð <card>Çåŕð Ţéŕɱš</card>. ························]",
+  "signup_consent_lsp_eu_business": "[Î åççéþţ ţĥé <terms>ĻŠÞ ÉÛ Ţéŕɱš öƒ Šéŕṽîçé</terms> åñð <fees>Ƒéé Šçĥéðûļé</fees>. ···················]",
   "signup_consent_lsp_eu_read": "[ĻŠÞ ÉÛ ðöçûɱéñţš: <kid>Ķéý îñƒöŕɱåţîöñ</kid> · <restrictions>Ļîɱîţš</restrictions> · <privacy>Þŕîṽåçý</privacy> · <sid>Ĥûñĝåŕý îñƒö šĥééţ</sid> ··························]",
   "signup_invite_request_message": "[Ñö îñṽîţé çöðé? <link>Ŕéǫûéšţ öñé ĥéŕé</link> ············]",
   "signup_email_label": "[Éɱåîļ ··]",

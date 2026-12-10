@@ -352,6 +352,7 @@ declare const messages: {
   readonly "signup_consent_message": "I agree to the <terms>Terms & Conditions</terms> and <privacy>Privacy Policy</privacy>"
   readonly "signup_consent_bringin": "I accept Bringin’s <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>."
   readonly "signup_consent_lsp_eu": "I accept the <terms>LSP EU Terms of Service</terms>, <fees>Fee Schedule</fees> and <card>Card Terms</card>."
+  readonly "signup_consent_lsp_eu_business": "I accept the <terms>LSP EU Terms of Service</terms> and <fees>Fee Schedule</fees>."
   readonly "signup_consent_lsp_eu_read": "LSP EU documents: <kid>Key information</kid> · <restrictions>Limits</restrictions> · <privacy>Privacy</privacy> · <sid>Hungary info sheet</sid>"
   readonly "signup_invite_request_message": "No invite code? <link>Request one here</link>"
   readonly "signup_email_label": "Email"
