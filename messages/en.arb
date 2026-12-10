@@ -8951,5 +8951,45 @@
         "example": "x"
       }
     }
-  }
+  },
+  "settings_sepa_instant_limit_title": "SEPA Instant limit",
+  "settings_sepa_instant_limit_intro": "Set the most you can send by SEPA Instant. It helps protect your money if someone gets into your account.",
+  "settings_sepa_instant_limit_current_label": "Current limit",
+  "settings_sepa_instant_limit_none": "No limit",
+  "settings_sepa_instant_limit_per_day": "{amount} per day",
+  "@settings_sepa_instant_limit_per_day": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€5,000.00"
+      }
+    }
+  },
+  "settings_sepa_instant_limit_per_payment": "{amount} per payment",
+  "@settings_sepa_instant_limit_per_payment": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€500.00"
+      }
+    }
+  },
+  "settings_sepa_instant_limit_type_label": "Limit type",
+  "settings_sepa_instant_limit_type_daily": "Per day",
+  "settings_sepa_instant_limit_type_per_payment": "Per payment",
+  "settings_sepa_instant_limit_daily_help": "Counts what you send each day, from midnight UTC.",
+  "settings_sepa_instant_limit_per_payment_help": "The most you can send in one payment.",
+  "settings_sepa_instant_limit_amount_label": "Amount",
+  "settings_sepa_instant_limit_amount_help": "Up to €100,000",
+  "settings_sepa_instant_limit_error_amount": "Enter an amount.",
+  "settings_sepa_instant_limit_error_max": "The limit can be at most €100,000.",
+  "settings_sepa_instant_limit_action_save": "Save limit",
+  "settings_sepa_instant_limit_action_remove": "Remove limit",
+  "settings_sepa_instant_limit_saved": "Limit saved",
+  "settings_sepa_instant_limit_removed": "Limit removed",
+  "settings_sepa_instant_limit_error_load": "We couldn’t load your limit. Please try again.",
+  "settings_sepa_instant_limit_needs_emoney": "Switch to an e-money account to set a limit.",
+  "settings_sepa_instant_limit_owner_only": "Only an owner can change the limit.",
+  "send_error_sepa_instant_limit": "This payment is above your SEPA Instant limit. Send a smaller amount or change the limit in Settings.",
+  "send_error_sepa_instant_limit_action": "Change limit"
 }
