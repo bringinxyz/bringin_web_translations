@@ -5867,11 +5867,11 @@
       }
     }
   },
-  "add_funds_bank_title": "Copy your bank details",
+  "add_funds_bank_title": "Copy your account details",
   "add_funds_bank_country": "Country",
   "add_funds_bank_account_holder": "Account holder name",
   "add_funds_bank_iban": "IBAN",
-  "add_funds_bank_name": "Bank name",
+  "add_funds_bank_name": "Account provider",
   "add_funds_bank_address": "Bank address",
   "add_funds_bank_bic": "BIC",
   "add_funds_bank_account_number": "Account number",
