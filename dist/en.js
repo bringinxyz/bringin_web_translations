@@ -3381,7 +3381,7 @@ const messages = Object.freeze({
   "send_verify_title": "Verify euro transfer",
   "send_summary_bank_label": "Bank",
   "send_summary_amount_label": "Amount",
-  "send_verify_third_party_note": "This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes.",
+  "send_verify_third_party_note": "Payments to other banks usually arrive within minutes.",
   "send_verify_action_submit": "Submit",
   "send_verify_action_verify": "Verify",
   "send_leave_title": "Cancel this transfer?",

@@ -3381,7 +3381,7 @@ declare const messages: {
   readonly "send_verify_title": "Verify euro transfer"
   readonly "send_summary_bank_label": "Bank"
   readonly "send_summary_amount_label": "Amount"
-  readonly "send_verify_third_party_note": "This payment goes to someone else, so it’s reviewed before it’s sent. This usually takes a few minutes."
+  readonly "send_verify_third_party_note": "Payments to other banks usually arrive within minutes."
   readonly "send_verify_action_submit": "Submit"
   readonly "send_verify_action_verify": "Verify"
   readonly "send_leave_title": "Cancel this transfer?"

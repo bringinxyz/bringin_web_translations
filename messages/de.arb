@@ -6051,7 +6051,7 @@
   "send_verify_title": "Euro-Überweisung bestätigen",
   "send_summary_bank_label": "Bank",
   "send_summary_amount_label": "Betrag",
-  "send_verify_third_party_note": "Diese Zahlung geht an eine andere Person und wird daher vor dem Versand geprüft. Das dauert meist ein paar Minuten.",
+  "send_verify_third_party_note": "Zahlungen an andere Banken kommen meist innerhalb weniger Minuten an.",
   "send_verify_action_submit": "Absenden",
   "send_verify_action_verify": "Bestätigen",
   "send_leave_title": "Diese Überweisung abbrechen?",
