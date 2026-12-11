@@ -4671,7 +4671,13 @@ const messages = Object.freeze({
   "referral_rules_code_username_age": "Dein Code ist dein Benutzername und funktioniert, sobald dein Konto {days, plural, =1{1 Tag} other{# Tage}} alt ist.",
   "referral_rules_code_username": "Dein Code ist dein Benutzername.",
   "referral_rules_code_age": "Dein Code funktioniert, sobald dein Konto {days, plural, =1{1 Tag} other{# Tage}} alt ist.",
-  "referral_rewards_for_fee_share": "Von {name} gezahlte Gebühren"
+  "referral_rewards_for_fee_share": "Von {name} gezahlte Gebühren",
+  "sell_recipient_needs_emoney": "Wechsle zu einem E-Geld-Konto, um es zu nutzen",
+  "sell_error_add_account_again": "Wir konnten nicht bestätigen, wem dieses Bankkonto gehört. Füge es erneut als Empfänger hinzu und versuche es noch einmal.",
+  "connect_badge_turned_off": "Ausgeschaltet",
+  "connect_turned_off_message": "Wechsle zu einem E-Geld-Konto, um sie wieder zu nutzen. Geld, das du jetzt dorthin sendest, wird gehalten, bis sich unser Team bei dir meldet.",
+  "connect_turned_off_action": "Zu einem E-Geld-Konto wechseln",
+  "settings_payment_account_withdraw_connections": "{count, plural, =1{1 Verbindung zum Konto einer anderen Person ist ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.} other{# Verbindungen zu Konten anderer Personen sind ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.}}"
 })
 
 export default messages

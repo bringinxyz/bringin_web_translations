@@ -4715,7 +4715,13 @@ const messages = Object.freeze({
   "settings_sepa_instant_limit_needs_emoney": "Switch to an e-money account to set a limit.",
   "settings_sepa_instant_limit_owner_only": "Only an owner can change the limit.",
   "send_error_sepa_instant_limit": "This payment is above your SEPA Instant limit. Send a smaller amount or change the limit in Settings.",
-  "send_error_sepa_instant_limit_action": "Change limit"
+  "send_error_sepa_instant_limit_action": "Change limit",
+  "sell_recipient_needs_emoney": "Switch to an e-money account to use it",
+  "sell_error_add_account_again": "We couldn’t confirm who owns this bank account. Add it again as a recipient and try once more.",
+  "connect_badge_turned_off": "Turned off",
+  "connect_turned_off_message": "Switch to an e-money account to use it again. Money sent to it now is held until our team contacts you.",
+  "connect_turned_off_action": "Switch to an e-money account",
+  "settings_payment_account_withdraw_connections": "{count, plural, =1{1 connection to someone else’s account is turned off until you switch back. Money sent to it is held.} other{# connections to someone else’s account are turned off until you switch back. Money sent to them is held.}}"
 })
 
 export default messages
