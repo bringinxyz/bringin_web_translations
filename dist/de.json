@@ -2749,6 +2749,8 @@
   "sell_to_bank_resolving_getting_address": "Deine Bitcoin-Einzahlungsadresse wird abgerufen",
   "sell_to_bank_resolving_loading_label": "Connection wird eingerichtet",
   "sell_to_bank_select_notice": "Wähle ein gespeichertes Bankkonto auf deinen Namen. Die Bitcoin kommen aus deiner externen Wallet.",
+  "sell_to_bank_select_notice_upgraded": "Verkaufe an jedes gespeicherte Bankkonto, deins oder das einer anderen Person. Die Bitcoin kommen aus deiner externen Wallet.",
+  "sell_to_bank_select_notice_not_upgraded": "Verkaufe an ein Bankkonto auf deinen Namen. <link>Wechsle zu einem E-Geld-Konto</link>, um auch an das Konto einer anderen Person zu verkaufen.",
   "sell_to_bank_select_title": "Empfänger auswählen oder hinzufügen",
   "sell_to_bank_list_error": "Wir konnten deine Empfänger nicht laden.",
   "sell_to_bank_list_empty": "Noch keine Empfänger hinzugefügt.",

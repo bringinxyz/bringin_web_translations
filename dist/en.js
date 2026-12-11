@@ -2769,6 +2769,8 @@ const messages = Object.freeze({
   "sell_to_bank_resolving_getting_address": "Getting your Bitcoin deposit address",
   "sell_to_bank_resolving_loading_label": "Setting up connection",
   "sell_to_bank_select_notice": "Choose a saved bank account in your name. Bitcoin will come from your external wallet.",
+  "sell_to_bank_select_notice_upgraded": "Sell to any saved bank account, yours or someone else’s. Bitcoin comes from your external wallet.",
+  "sell_to_bank_select_notice_not_upgraded": "Sell to a bank account in your name. <link>Switch to an e-money account</link> to also sell to someone else’s.",
   "sell_to_bank_select_title": "Select or add a beneficiary",
   "sell_to_bank_list_error": "We couldn’t load your beneficiaries.",
   "sell_to_bank_list_empty": "No beneficiaries added yet.",
