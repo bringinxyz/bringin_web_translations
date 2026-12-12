@@ -1156,7 +1156,7 @@ declare const messages: {
   readonly "tx_stage_need_information": "We need more information"
   readonly "tx_failure_lightning": "The Lightning payment couldn’t go through. Your funds weren’t sent — you can try again."
   readonly "tx_failure_swap": "We couldn’t complete the exchange."
-  readonly "tx_failure_sepa": "Your bank couldn’t accept the transfer. Check your bank details and try again."
+  readonly "tx_failure_sepa": "The receiving bank couldn’t accept the transfer. Check the account details and try again."
   readonly "tx_failure_compliance": "We can’t complete this transaction. Contact us at support@bringin.xyz and we’ll help."
   readonly "tx_failure_generic": "Something went wrong. Contact us at support@bringin.xyz and we’ll help."
   readonly "tx_restricted_title": "This action is currently restricted"

@@ -1156,7 +1156,7 @@ const messages = Object.freeze({
   "tx_stage_need_information": "Wir benötigen weitere Informationen",
   "tx_failure_lightning": "Die Lightning-Zahlung konnte nicht durchgeführt werden. Dein Guthaben wurde nicht gesendet – du kannst es erneut versuchen.",
   "tx_failure_swap": "Wir konnten den Umtausch nicht abschließen. Dein Guthaben ist sicher auf deinem Konto.",
-  "tx_failure_sepa": "Deine Bank konnte die Überweisung nicht annehmen. Prüfe deine Bankverbindung und versuche es erneut.",
+  "tx_failure_sepa": "Die Empfängerbank konnte die Überweisung nicht annehmen. Prüfe die Kontodaten und versuche es erneut.",
   "tx_failure_compliance": "Wir können diese Transaktion nicht abschließen. Schreib uns an support@bringin.xyz und wir helfen dir.",
   "tx_failure_generic": "Etwas ist schiefgelaufen. Schreib uns an support@bringin.xyz und wir helfen dir.",
   "tx_restricted_title": "Diese Aktion ist derzeit eingeschränkt",
