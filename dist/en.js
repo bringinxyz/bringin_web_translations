@@ -4786,6 +4786,8 @@ const messages = Object.freeze({
   "xmas_sats_tx_subtype": "Scratch card",
   "xmas_sats_meta_title": "Christmas sats",
   "xmas_sats_reveal": "Reveal",
+  "xmas_sats_scratch_hint": "Drag across the card to scratch it.",
+  "xmas_sats_reveal_instead": "Or reveal it",
   "xmas_sats_post_on_x": "Post on X",
   "xmas_sats_post_on": "Post on",
   "xmas_sats_back_home": "Back to home"

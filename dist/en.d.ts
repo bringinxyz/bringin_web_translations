@@ -4786,6 +4786,8 @@ declare const messages: {
   readonly "xmas_sats_tx_subtype": "Scratch card"
   readonly "xmas_sats_meta_title": "Christmas sats"
   readonly "xmas_sats_reveal": "Reveal"
+  readonly "xmas_sats_scratch_hint": "Drag across the card to scratch it."
+  readonly "xmas_sats_reveal_instead": "Or reveal it"
   readonly "xmas_sats_post_on_x": "Post on X"
   readonly "xmas_sats_post_on": "Post on"
   readonly "xmas_sats_back_home": "Back to home"
