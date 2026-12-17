@@ -9146,7 +9146,7 @@
     }
   },
   "xmas_sats_rule_3_title": "Get paid",
-  "xmas_sats_rule_3_body": "As sats on your card balance with Pro, or in euros to your Euro account.",
+  "xmas_sats_rule_3_body": "Once your payment goes through: as sats on your card balance with Pro, or in euros to your Euro account.",
   "xmas_sats_got_it": "Got it",
   "xmas_sats_load_failed": "Couldn't load your scratch cards.",
   "xmas_sats_retry": "Try again",
@@ -9182,6 +9182,7 @@
       }
     }
   },
+  "xmas_sats_payout_awaiting": "Paid once your payment goes through",
   "xmas_sats_payout_on_way_euro": "On its way to your Euro account",
   "xmas_sats_payout_on_way_card": "On its way to your card balance",
   "xmas_sats_payout_paid_euro": "Paid to your Euro account",
@@ -9197,9 +9198,9 @@
     }
   },
   "xmas_sats_expired": "Expired",
-  "xmas_sats_voided": "No longer valid",
+  "xmas_sats_voided": "Payment didn't go through",
   "xmas_sats_err_expired": "This card has expired.",
-  "xmas_sats_err_voided": "This card is no longer valid because its payment was reversed.",
+  "xmas_sats_err_voided": "Your payment didn't go through, so this card was cancelled.",
   "xmas_sats_err_not_found": "We couldn't find this card.",
   "xmas_sats_err_business": "Scratch cards are for personal accounts only.",
   "xmas_sats_tx_subtype": "Scratch card",
