@@ -2044,6 +2044,7 @@
   "tx_status_needs_approval": "Deine Freigabe erforderlich",
   "tx_status_on_its_way": "Unterwegs",
   "tx_status_initiated": "Veranlasst",
+  "tx_status_sending_to_wallet": "Wird an deine Wallet gesendet",
   "tx_status_completed": "Abgeschlossen",
   "tx_status_failed": "Fehlgeschlagen",
   "tx_status_cancelled": "Storniert",
@@ -4209,6 +4210,29 @@
   "wallet_send_error_payment_failed": "Die Zahlung ist nicht durchgegangen. Bitte versuche es erneut.",
   "wallet_send_action_change": "Ändern",
   "wallet_send_error_too_much": "Mehr, als die Wallet inklusive Netzwerkgebühr enthält.",
+  "wallet_balance_incoming": "+{amount} eingehend",
+  "@wallet_balance_incoming": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "₿0,00106017"
+      }
+    }
+  },
+  "wallet_balance_incoming_note": "Kommt nach 1 Bestätigung an, meist in 10–60 Minuten.",
+  "wallet_send_error_incoming_pending": "Dein Guthaben beträgt noch {balance}. {incoming} ist unterwegs und kann gesendet werden, sobald es im Bitcoin-Netzwerk bestätigt ist.",
+  "@wallet_send_error_incoming_pending": {
+    "placeholders": {
+      "balance": {
+        "type": "String",
+        "example": "₿0,00000000"
+      },
+      "incoming": {
+        "type": "String",
+        "example": "₿0,00106017"
+      }
+    }
+  },
   "wallet_send_fee_label": "Netzwerkgebühr",
   "wallet_send_fees_loading_label": "Netzwerkgebühren werden geladen",
   "wallet_send_fee_summary_about": "ca. {amount}",
