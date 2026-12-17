@@ -4787,6 +4787,7 @@ declare const messages: {
   readonly "xmas_sats_meta_title": "Christmas sats"
   readonly "xmas_sats_reveal": "Reveal"
   readonly "xmas_sats_post_on_x": "Post on X"
+  readonly "xmas_sats_post_on": "Post on"
   readonly "xmas_sats_back_home": "Back to home"
 }
 

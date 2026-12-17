@@ -4787,6 +4787,7 @@ const messages = Object.freeze({
   "xmas_sats_meta_title": "Christmas sats",
   "xmas_sats_reveal": "Reveal",
   "xmas_sats_post_on_x": "Post on X",
+  "xmas_sats_post_on": "Post on",
   "xmas_sats_back_home": "Back to home"
 })
 

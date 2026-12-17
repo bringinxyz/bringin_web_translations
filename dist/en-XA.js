@@ -4787,6 +4787,7 @@ const messages = Object.freeze({
   "xmas_sats_meta_title": "[Çĥŕîšţɱåš šåţš ·····]",
   "xmas_sats_reveal": "[Ŕéṽéåļ ···]",
   "xmas_sats_post_on_x": "[Þöšţ öñ Ẋ ····]",
+  "xmas_sats_post_on": "[Þöšţ öñ ···]",
   "xmas_sats_back_home": "[Ɓåçķ ţö ĥöɱé ·····]"
 })
 
