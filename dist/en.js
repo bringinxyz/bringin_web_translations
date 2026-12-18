@@ -4743,7 +4743,7 @@ const messages = Object.freeze({
   "xmas_sats_source_send": "Sent euros · {date}",
   "xmas_sats_why_send": "For your euro transfer on {date}. Every card wins.",
   "xmas_sats_scratch_title": "Scratch to reveal your reward",
-  "xmas_sats_scratch_semantics": "Scratch card. Scratch it, or press Reveal, to see your reward.",
+  "xmas_sats_scratch_semantics": "Scratch card. Drag across it to see your reward.",
   "xmas_sats_you_won": "You won",
   "xmas_sats_won_title": "You won {amount} sats",
   "xmas_sats_pro_nudge_title": "Get your next reward in sats",
@@ -4786,9 +4786,7 @@ const messages = Object.freeze({
   "xmas_sats_err_business": "Scratch cards are for personal accounts only.",
   "xmas_sats_tx_subtype": "Scratch card",
   "xmas_sats_meta_title": "Christmas sats",
-  "xmas_sats_reveal": "Reveal",
   "xmas_sats_scratch_hint": "Drag across the card to scratch it.",
-  "xmas_sats_reveal_instead": "Or reveal it",
   "xmas_sats_post_on_x": "Post on X",
   "xmas_sats_post_on": "Post on",
   "xmas_sats_back_home": "Back to home"

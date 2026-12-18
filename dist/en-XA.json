@@ -4742,7 +4742,7 @@
   "xmas_sats_source_send": "[Šéñţ éûŕöš · {date} ·····]",
   "xmas_sats_why_send": "[Ƒöŕ ýöûŕ éûŕö ţŕåñšƒéŕ öñ {date}. Éṽéŕý çåŕð ŵîñš. ················]",
   "xmas_sats_scratch_title": "[Šçŕåţçĥ ţö ŕéṽéåļ ýöûŕ ŕéŵåŕð ···········]",
-  "xmas_sats_scratch_semantics": "[Šçŕåţçĥ çåŕð. Šçŕåţçĥ îţ, öŕ þŕéšš Ŕéṽéåļ, ţö šéé ýöûŕ ŕéŵåŕð. ······················]",
+  "xmas_sats_scratch_semantics": "[Šçŕåţçĥ çåŕð. Ðŕåĝ åçŕöšš îţ ţö šéé ýöûŕ ŕéŵåŕð. ·················]",
   "xmas_sats_you_won": "[Ýöû ŵöñ ···]",
   "xmas_sats_won_title": "[Ýöû ŵöñ {amount} šåţš ·····]",
   "xmas_sats_pro_nudge_title": "[Ĝéţ ýöûŕ ñéẋţ ŕéŵåŕð îñ šåţš ··········]",
@@ -4785,9 +4785,7 @@
   "xmas_sats_err_business": "[Šçŕåţçĥ çåŕðš åŕé ƒöŕ þéŕšöñåļ åççöûñţš öñļý. ················]",
   "xmas_sats_tx_subtype": "[Šçŕåţçĥ çåŕð ·····]",
   "xmas_sats_meta_title": "[Çĥŕîšţɱåš šåţš ·····]",
-  "xmas_sats_reveal": "[Ŕéṽéåļ ···]",
   "xmas_sats_scratch_hint": "[Ðŕåĝ åçŕöšš ţĥé çåŕð ţö šçŕåţçĥ îţ. ·············]",
-  "xmas_sats_reveal_instead": "[Öŕ ŕéṽéåļ îţ ·····]",
   "xmas_sats_post_on_x": "[Þöšţ öñ Ẋ ····]",
   "xmas_sats_post_on": "[Þöšţ öñ ···]",
   "xmas_sats_back_home": "[Ɓåçķ ţö ĥöɱé ·····]"
