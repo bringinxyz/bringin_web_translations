@@ -9123,16 +9123,20 @@
       }
     }
   },
-  "xmas_sats_pro_nudge_title": "Get your next reward in sats",
-  "xmas_sats_pro_nudge_body": "With Pro, scratch card rewards land as sats on your card balance.",
+  "xmas_sats_pro_nudge_title": "Keep your next reward in sats",
+  "xmas_sats_pro_nudge_body": "Without Pro, rewards are paid in euros. With Pro, they land as sats on your card balance.",
   "xmas_sats_get_pro_in_app": "Get Pro in the Bringin app",
-  "xmas_sats_post_on_x_semantics": "Post on X",
-  "xmas_sats_share_text": "I just won {amount} sats from a Bringin scratch card. Pay by card or send euros with Bringin to win your own.",
+  "xmas_sats_post_on_x_semantics": "Share on X",
+  "xmas_sats_share_text": "I just won {amount} sats with a @bringinxyz scratch card 🎁 This Christmas every payment is a scratch. Win up to {max} sats 👉",
   "@xmas_sats_share_text": {
     "placeholders": {
       "amount": {
         "type": "String",
         "example": "2 100"
+      },
+      "max": {
+        "type": "String",
+        "example": "100 000"
       }
     }
   },
@@ -9198,9 +9202,18 @@
       }
     }
   },
+  "xmas_sats_paid_as": "Paid as {amount}",
+  "@xmas_sats_paid_as": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€0,42"
+      }
+    }
+  },
   "xmas_sats_total_sub_card": "On your card balance",
   "xmas_sats_total_sub_euro_only": "Paid in euros to your Euro account",
-  "xmas_sats_total_sub_both": "Plus {eur} in euros to your Euro account",
+  "xmas_sats_total_sub_both": "{eur} of it paid in euros to your Euro account",
   "@xmas_sats_total_sub_both": {
     "placeholders": {
       "eur": {
@@ -9234,6 +9247,6 @@
   "xmas_sats_meta_title": "Christmas sats",
   "xmas_sats_scratch_hint": "Drag across the card to scratch it.",
   "xmas_sats_post_on_x": "Post on X",
-  "xmas_sats_post_on": "Post on",
+  "xmas_sats_post_on": "Share on",
   "xmas_sats_back_home": "Back to home"
 }
