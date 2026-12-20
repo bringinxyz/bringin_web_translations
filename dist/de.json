@@ -4721,7 +4721,7 @@
   "connect_turned_off_message": "Wechsle zu einem E-Geld-Konto, um sie wieder zu nutzen. Geld, das du jetzt dorthin sendest, wird gehalten, bis sich unser Team bei dir meldet.",
   "connect_turned_off_action": "Zu einem E-Geld-Konto wechseln",
   "settings_payment_account_withdraw_connections": "{count, plural, =1{1 Verbindung zum Konto einer anderen Person ist ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.} other{# Verbindungen zu Konten anderer Personen sind ausgeschaltet, bis du zurückwechselst. Geld, das dorthin gesendet wird, wird gehalten.}}",
-  "xmas_sats_banner_title": "Jede Zahlung ist eine Rubbelkarte",
+  "xmas_sats_banner_title": "Gratis Sats bei jeder Zahlung",
   "xmas_sats_banner_cta": "{count, plural, =1{1 Karte rubbeln} other{# Karten rubbeln}}",
   "xmas_sats_banner_cta_none": "Deine Karten ansehen",
   "xmas_sats_banner_semantics": "Weihnachts-Sats: deine Rubbelkarten öffnen",

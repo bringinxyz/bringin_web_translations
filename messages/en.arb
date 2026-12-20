@@ -9031,7 +9031,7 @@
       }
     }
   },
-  "xmas_sats_banner_title": "Every payment is a scratch",
+  "xmas_sats_banner_title": "Earn free sats on every payment",
   "xmas_sats_banner_cta": "{count, plural, =1{Scratch 1 card} other{Scratch # cards}}",
   "@xmas_sats_banner_cta": {
     "placeholders": {
