@@ -8746,7 +8746,7 @@
   "send_sepa_limit_body": "Dein Limit liegt bei {limit}. Sende einen kleineren Betrag oder ändere dein Limit.",
   "send_sepa_limit_restart": "Starte die Zahlung neu, nachdem du den Betrag oder das Limit geändert hast.",
   "send_sepa_limit_action_edit_amount": "Betrag ändern",
-  "xmas_sats_banner_title": "Jede Zahlung ist eine Rubbelkarte",
+  "xmas_sats_banner_title": "Gratis Sats bei jeder Zahlung",
   "xmas_sats_banner_cta": "{count, plural, =1{1 Karte rubbeln} other{# Karten rubbeln}}",
   "xmas_sats_banner_cta_none": "Deine Karten ansehen",
   "xmas_sats_banner_semantics": "Weihnachts-Sats: deine Rubbelkarten öffnen",
