@@ -4869,7 +4869,7 @@ const messages = Object.freeze({
   "connect_agent_title": "{app} verbinden?",
   "connect_agent_title_local": "App auf deinem Computer verbinden?",
   "connect_agent_host": "Der Zugriff geht an {host}",
-  "connect_agent_host_local": "Wir können nicht prüfen, welche App das ist. Claude Code verbindet sich zum Beispiel so.",
+  "connect_agent_host_local": "Wir können nicht prüfen, welche App das ist. Claude Code verbindet sich zum Beispiel so. Schicke niemandem eine Adresse oder einen Code aus deinem Browser.",
   "connect_agent_business_label": "Geschäftskonto",
   "connect_agent_business_placeholder": "Unternehmen wählen",
   "connect_agent_can_title": "Die App kann",

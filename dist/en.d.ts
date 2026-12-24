@@ -4875,7 +4875,7 @@ declare const messages: {
   readonly "connect_agent_title": "Connect {app}?"
   readonly "connect_agent_title_local": "Connect an app on your computer?"
   readonly "connect_agent_host": "Access goes to {host}"
-  readonly "connect_agent_host_local": "We can’t check which app this is. Claude Code, for example, connects this way."
+  readonly "connect_agent_host_local": "We can’t check which app this is. Claude Code, for example, connects this way. Never send an address or code from your browser to anyone."
   readonly "connect_agent_business_label": "Business account"
   readonly "connect_agent_business_placeholder": "Choose a business"
   readonly "connect_agent_can_title": "It can"

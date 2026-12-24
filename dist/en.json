@@ -4874,7 +4874,7 @@
   "connect_agent_title": "Connect {app}?",
   "connect_agent_title_local": "Connect an app on your computer?",
   "connect_agent_host": "Access goes to {host}",
-  "connect_agent_host_local": "We can’t check which app this is. Claude Code, for example, connects this way.",
+  "connect_agent_host_local": "We can’t check which app this is. Claude Code, for example, connects this way. Never send an address or code from your browser to anyone.",
   "connect_agent_business_label": "Business account",
   "connect_agent_business_placeholder": "Choose a business",
   "connect_agent_can_title": "It can",
