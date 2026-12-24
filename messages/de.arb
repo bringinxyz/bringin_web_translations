@@ -8859,5 +8859,111 @@
   "xmas_sats_scratch_hint": "Wische über die Karte, um sie freizurubbeln.",
   "xmas_sats_post_on_x": "Auf X teilen",
   "xmas_sats_post_on": "Teilen auf",
-  "xmas_sats_back_home": "Zur Startseite"
+  "xmas_sats_back_home": "Zur Startseite",
+  "settings_menu_ai_apps": "KI-Apps",
+  "ai_apps_title": "KI-Apps",
+  "ai_apps_intro": "Verbinde eine KI-App wie Claude und stelle ihr Fragen zu deinen Guthaben, Zahlungen, Käufen, Verkäufen und Gebühren. Sie kann nur lesen und kein Geld bewegen.",
+  "ai_apps_connect_title": "Claude verbinden",
+  "ai_apps_connect_message": "Füge in Claude einen eigenen Connector mit dieser Adresse hinzu. Claude bringt dich dann zur Freigabe hierher zurück.",
+  "ai_apps_address_label": "Adresse",
+  "ai_apps_list_title": "Verbunden",
+  "ai_apps_list_empty": "Noch keine KI-App verbunden.",
+  "ai_apps_row_until": "Zugriff bis {date}",
+  "@ai_apps_row_until": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "description": "Last day of the access, already formatted"
+      }
+    }
+  },
+  "ai_apps_row_expired": "Abgelaufen. Verbinde die App erneut, um sie weiter zu nutzen.",
+  "ai_apps_row_last_used": "Zuletzt genutzt {when}",
+  "@ai_apps_row_last_used": {
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "description": "Relative time, e.g. 5 minutes ago"
+      }
+    }
+  },
+  "ai_apps_row_never_used": "Noch nicht genutzt",
+  "ai_apps_action_disconnect": "Trennen",
+  "ai_apps_disconnect_title": "{name} trennen?",
+  "@ai_apps_disconnect_title": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "description": "Name of the AI app"
+      }
+    }
+  },
+  "ai_apps_disconnect_message": "Die App verliert sofort den Zugriff auf dein Konto. Du kannst sie später wieder verbinden.",
+  "ai_apps_disconnected_notice": "{name} ist getrennt",
+  "@ai_apps_disconnected_notice": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "description": "Name of the AI app"
+      }
+    }
+  },
+  "ai_apps_token_intro": "Verlangt deine App ein Token, statt dich anzumelden?",
+  "ai_apps_token_action": "Token erstellen",
+  "ai_apps_token_title": "Token erstellen",
+  "ai_apps_token_name_label": "Name der App",
+  "ai_apps_token_ready_title": "Token kopieren",
+  "ai_apps_token_ready_message": "Wir zeigen dieses Token nur einmal. Wer es hat, kann dein Geschäftskonto lesen, bis du es trennst.",
+  "ai_apps_token_label": "Token",
+  "ai_apps_duration_label": "Zugriff endet nach",
+  "ai_apps_duration_days": "{days, plural, one {# Tag} other {# Tagen}}",
+  "@ai_apps_duration_days": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "description": "Number of days"
+      }
+    }
+  },
+  "ai_apps_unavailable_title": "Noch nicht verfügbar",
+  "ai_apps_unavailable_message": "Für dein Konto kannst du noch keine KI-App verbinden.",
+  "ai_apps_error_load": "Wir konnten deine KI-Apps nicht laden. Bitte versuche es erneut.",
+  "ai_apps_error_action": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+  "connect_agent_meta_title": "KI-App verbinden",
+  "connect_agent_title": "{app} verbinden?",
+  "@connect_agent_title": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "description": "Name of the AI app, e.g. Claude"
+      }
+    }
+  },
+  "connect_agent_title_local": "App auf deinem Computer verbinden?",
+  "connect_agent_host": "Der Zugriff geht an {host}",
+  "@connect_agent_host": {
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "description": "Web address of the AI app, e.g. claude.ai"
+      }
+    }
+  },
+  "connect_agent_host_local": "Wir können nicht prüfen, welche App das ist. Claude Code verbindet sich zum Beispiel so.",
+  "connect_agent_business_label": "Geschäftskonto",
+  "connect_agent_business_placeholder": "Unternehmen wählen",
+  "connect_agent_can_title": "Die App kann",
+  "connect_agent_can_read": "deine Guthaben, Zahlungen und Trades der letzten 89 Tage sehen, mit Namen und Verwendungszwecken",
+  "connect_agent_can_export": "Kontoauszüge und Exportdateien vorbereiten",
+  "connect_agent_cannot_title": "Die App kann nicht",
+  "connect_agent_cannot_move": "Geld senden, kaufen oder verkaufen",
+  "connect_agent_cannot_change": "dein Konto oder deine Einstellungen ändern",
+  "connect_agent_warning_title": "Verbinde nur, wenn du das selbst gestartet hast",
+  "connect_agent_warning_message": "Hat dir jemand diesen Link geschickt? Brich ab. Die Person könnte sonst dein Geschäftskonto lesen.",
+  "connect_agent_action_connect": "Verbinden",
+  "connect_agent_going_back": "Wir bringen dich zurück zu deiner App",
+  "connect_agent_expired_title": "Diese Anfrage ist abgelaufen",
+  "connect_agent_expired_message": "Geh zurück zu deiner KI-App und starte erneut.",
+  "connect_agent_no_business_message": "KI-Apps verbinden sich mit einem Geschäftskonto. Nur eine Inhaberin oder ein Inhaber kann das freigeben.",
+  "connect_agent_action_dashboard": "Zum Dashboard"
 }
