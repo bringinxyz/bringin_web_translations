@@ -4880,7 +4880,8 @@ declare const messages: {
   readonly "connect_agent_business_placeholder": "Choose a business"
   readonly "connect_agent_can_title": "It can"
   readonly "connect_agent_can_read": "See your balances, payments and trades of the last 89 days, with names and references"
-  readonly "connect_agent_can_export": "Prepare statements and export files"
+  readonly "connect_agent_can_details": "See your company details and IBAN"
+  readonly "connect_agent_can_export": "Prepare statements and export files, and links to share them"
   readonly "connect_agent_cannot_title": "It can’t"
   readonly "connect_agent_cannot_move": "Send money, buy or sell"
   readonly "connect_agent_cannot_change": "Change your account or settings"
@@ -4892,6 +4893,15 @@ declare const messages: {
   readonly "connect_agent_expired_message": "Go back to your AI app and start again."
   readonly "connect_agent_no_business_message": "AI apps connect to a business account, and only an owner can approve it."
   readonly "connect_agent_action_dashboard": "Go to dashboard"
+  readonly "agent_history_meta_title": "Older transactions"
+  readonly "agent_history_title": "Let {app} see older transactions?"
+  readonly "agent_history_message": "It can see transactions from {date} until today for 15 minutes. After that, only the last 89 days again."
+  readonly "agent_history_warning_title": "Only allow this if you asked for it just now"
+  readonly "agent_history_warning_message": "Did someone send you this link? Cancel."
+  readonly "agent_history_action_allow": "Allow for 15 minutes"
+  readonly "agent_history_done_title": "Allowed for 15 minutes"
+  readonly "agent_history_done_message": "Go back to {app} and ask again."
+  readonly "agent_history_not_connected": "This app isn’t connected to this business."
 }
 
 export default messages
