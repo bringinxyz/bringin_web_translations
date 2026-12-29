@@ -9028,5 +9028,7 @@
       }
     }
   },
-  "agent_requests_action_allow": "Erlauben"
+  "agent_requests_action_allow": "Erlauben",
+  "settings_activity_event_ai_app_requests_on": "KI-App darf Zahlungsanforderungen erstellen",
+  "settings_activity_event_ai_app_requests_off": "Zahlungsanforderungen einer KI-App ausgeschaltet"
 }

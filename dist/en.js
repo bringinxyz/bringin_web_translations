@@ -4909,7 +4909,9 @@ const messages = Object.freeze({
   "ai_apps_row_requests": "Can create payment requests",
   "ai_apps_action_requests_off": "Turn off payment requests",
   "ai_apps_requests_off_notice": "{name} can no longer create payment requests",
-  "agent_requests_action_allow": "Allow"
+  "agent_requests_action_allow": "Allow",
+  "settings_activity_event_ai_app_requests_on": "AI app allowed to create payment requests",
+  "settings_activity_event_ai_app_requests_off": "Payment requests by an AI app turned off"
 })
 
 export default messages

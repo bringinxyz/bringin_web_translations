@@ -4903,7 +4903,9 @@ const messages = Object.freeze({
   "ai_apps_row_requests": "Kann Zahlungsanforderungen erstellen",
   "ai_apps_action_requests_off": "Zahlungsanforderungen ausschalten",
   "ai_apps_requests_off_notice": "{name} kann keine Zahlungsanforderungen mehr erstellen",
-  "agent_requests_action_allow": "Erlauben"
+  "agent_requests_action_allow": "Erlauben",
+  "settings_activity_event_ai_app_requests_on": "KI-App darf Zahlungsanforderungen erstellen",
+  "settings_activity_event_ai_app_requests_off": "Zahlungsanforderungen einer KI-App ausgeschaltet"
 })
 
 export default messages

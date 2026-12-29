@@ -9497,5 +9497,7 @@
       }
     }
   },
-  "agent_requests_action_allow": "Allow"
+  "agent_requests_action_allow": "Allow",
+  "settings_activity_event_ai_app_requests_on": "AI app allowed to create payment requests",
+  "settings_activity_event_ai_app_requests_off": "Payment requests by an AI app turned off"
 }

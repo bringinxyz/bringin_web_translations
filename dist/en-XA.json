@@ -4908,5 +4908,7 @@
   "ai_apps_row_requests": "[Çåñ çŕéåţé þåýɱéñţ ŕéǫûéšţš ··········]",
   "ai_apps_action_requests_off": "[Ţûŕñ öƒƒ þåýɱéñţ ŕéǫûéšţš ·········]",
   "ai_apps_requests_off_notice": "[{name} çåñ ñö ļöñĝéŕ çŕéåţé þåýɱéñţ ŕéǫûéšţš ··············]",
-  "agent_requests_action_allow": "[Åļļöŵ ··]"
+  "agent_requests_action_allow": "[Åļļöŵ ··]",
+  "settings_activity_event_ai_app_requests_on": "[ÅÎ åþþ åļļöŵéð ţö çŕéåţé þåýɱéñţ ŕéǫûéšţš ···············]",
+  "settings_activity_event_ai_app_requests_off": "[Þåýɱéñţ ŕéǫûéšţš ƀý åñ ÅÎ åþþ ţûŕñéð öƒƒ ··············]"
 }
