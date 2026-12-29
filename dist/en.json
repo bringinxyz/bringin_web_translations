@@ -4843,7 +4843,7 @@
   "xmas_sats_back_home": "Back to home",
   "settings_menu_ai_apps": "AI apps",
   "ai_apps_title": "AI apps",
-  "ai_apps_intro": "Connect an AI app such as Claude and ask it about your balances, payments, trades and fees. It can only read. It can’t move money.",
+  "ai_apps_intro": "Connect an AI app such as Claude and ask it about your balances, payments, trades and fees. It can’t move money.",
   "ai_apps_connect_title": "Connect Claude",
   "ai_apps_connect_message": "In Claude, add a custom connector with this address. Claude then brings you back here to approve it.",
   "ai_apps_address_label": "Address",
@@ -4900,5 +4900,13 @@
   "agent_history_action_allow": "Allow for 15 minutes",
   "agent_history_done_title": "Allowed for 15 minutes",
   "agent_history_done_message": "Go back to {app} and ask again.",
-  "agent_history_not_connected": "This app isn’t connected to this business."
+  "agent_history_not_connected": "This app isn’t connected to this business.",
+  "agent_requests_meta_title": "Payment requests",
+  "agent_requests_title": "Let {app} create payment requests?",
+  "agent_requests_message": "It can create Lightning payment requests, so your customers can pay into your Bitcoin wallet. It still can’t send money. You can turn this off in Settings at any time.",
+  "agent_requests_done_title": "Allowed",
+  "ai_apps_row_requests": "Can create payment requests",
+  "ai_apps_action_requests_off": "Turn off payment requests",
+  "ai_apps_requests_off_notice": "{name} can no longer create payment requests",
+  "agent_requests_action_allow": "Allow"
 }
