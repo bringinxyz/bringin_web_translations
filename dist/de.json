@@ -4837,7 +4837,7 @@
   "xmas_sats_back_home": "Zur Startseite",
   "settings_menu_ai_apps": "KI-Apps",
   "ai_apps_title": "KI-Apps",
-  "ai_apps_intro": "Verbinde eine KI-App wie Claude und stelle ihr Fragen zu deinen Guthaben, Zahlungen, Käufen, Verkäufen und Gebühren. Sie kann nur lesen und kein Geld bewegen.",
+  "ai_apps_intro": "Verbinde eine KI-App wie Claude und stelle ihr Fragen zu deinen Guthaben, Zahlungen, Käufen, Verkäufen und Gebühren. Sie kann kein Geld bewegen.",
   "ai_apps_connect_title": "Claude verbinden",
   "ai_apps_connect_message": "Füge in Claude einen eigenen Connector mit dieser Adresse hinzu. Claude bringt dich dann zur Freigabe hierher zurück.",
   "ai_apps_address_label": "Adresse",
@@ -4894,5 +4894,15 @@
   "agent_history_action_allow": "15 Minuten erlauben",
   "agent_history_done_title": "Für 15 Minuten erlaubt",
   "agent_history_done_message": "Geh zurück zu {app} und frag noch einmal.",
-  "agent_history_not_connected": "Diese App ist nicht mit diesem Unternehmen verbunden."
+  "agent_history_not_connected": "Diese App ist nicht mit diesem Unternehmen verbunden.",
+  "agent_requests_meta_title": "Zahlungsanforderungen",
+  "agent_requests_title": "Darf {app} Zahlungsanforderungen erstellen?",
+  "agent_requests_message": "Die App kann Lightning-Zahlungsanforderungen erstellen, damit Kunden in deine Bitcoin-Wallet zahlen können. Geld senden kann sie weiterhin nicht. Du kannst das jederzeit in den Einstellungen ausschalten.",
+  "agent_requests_done_title": "Erlaubt",
+  "ai_apps_row_requests": "Kann Zahlungsanforderungen erstellen",
+  "ai_apps_action_requests_off": "Zahlungsanforderungen ausschalten",
+  "ai_apps_requests_off_notice": "{name} kann keine Zahlungsanforderungen mehr erstellen",
+  "agent_requests_action_allow": "Erlauben",
+  "settings_activity_event_ai_app_requests_on": "KI-App darf Zahlungsanforderungen erstellen",
+  "settings_activity_event_ai_app_requests_off": "Zahlungsanforderungen einer KI-App ausgeschaltet"
 }
