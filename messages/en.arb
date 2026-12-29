@@ -9644,6 +9644,54 @@
       }
     }
   },
+  "settings_billing_order_first_payment": "First payment on {date}. Your plan starts once it arrives.",
+  "@settings_billing_order_first_payment": {
+    "description": "Business billing: the monthly payment is approved but the first one is not collected yet.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "31 January 2027"
+      }
+    }
+  },
+  "settings_billing_order_next_payment": "We’ll collect the next payment on {date}.",
+  "@settings_billing_order_next_payment": {
+    "description": "Payment method card of a business that pays monthly from its euro balance.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "28 February 2027"
+      }
+    }
+  },
+  "settings_billing_order_paused_low_balance": "Payment paused: your euro balance was too low. Add euros, then resume. We’ll collect the next payment on its usual day.",
+  "settings_billing_order_paused": "Payment paused. Resume it to keep your plan. We’ll collect the next payment on its usual day.",
+  "settings_billing_order_action_resume": "Resume payment",
+  "settings_billing_order_consent": "I authorise Bringin to collect {price} from my euro balance every month until I cancel.",
+  "@settings_billing_order_consent": {
+    "description": "Checkbox a business ticks before approving its monthly payment.",
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "€29.00"
+      }
+    }
+  },
+  "settings_billing_order_verify_title": "Approve monthly payment",
+  "settings_billing_order_amount_label": "Every month",
+  "settings_billing_order_first_label": "First payment",
+  "settings_billing_order_action_approve": "Approve",
+  "settings_billing_order_cancel_title": "Cancel your {plan} plan",
+  "@settings_billing_order_cancel_title": {
+    "description": "Title of the code step when a business cancels its monthly payment.",
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Business"
+      }
+    }
+  },
+  "settings_billing_order_ends_label": "Active until",
   "settings_billing_buy_error_has_plan": "You already have a plan.",
   "settings_billing_buy_error_payment_open": "A payment is already on its way. Wait a few minutes before you try again.",
   "settings_billing_buy_error_plan_unavailable": "This plan isn’t available right now.",

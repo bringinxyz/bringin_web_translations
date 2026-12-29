@@ -9175,6 +9175,54 @@
       }
     }
   },
+  "settings_billing_order_first_payment": "Erste Zahlung am {date}. Der Plan startet, sobald sie eingeht.",
+  "@settings_billing_order_first_payment": {
+    "description": "Business billing: the monthly payment is approved but the first one is not collected yet.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "31 January 2027"
+      }
+    }
+  },
+  "settings_billing_order_next_payment": "Die nächste Zahlung ziehen wir am {date} ein.",
+  "@settings_billing_order_next_payment": {
+    "description": "Payment method card of a business that pays monthly from its euro balance.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "28 February 2027"
+      }
+    }
+  },
+  "settings_billing_order_paused_low_balance": "Zahlung pausiert: Dein Euro-Guthaben war zu niedrig. Zahle Euro ein und setze sie dann fort. Die nächste Zahlung ziehen wir am üblichen Tag ein.",
+  "settings_billing_order_paused": "Zahlung pausiert. Setze sie fort, um deinen Plan zu behalten. Die nächste Zahlung ziehen wir am üblichen Tag ein.",
+  "settings_billing_order_action_resume": "Zahlung fortsetzen",
+  "settings_billing_order_consent": "Bringin darf {price} jeden Monat von meinem Euro-Guthaben einziehen, bis ich kündige.",
+  "@settings_billing_order_consent": {
+    "description": "Checkbox a business ticks before approving its monthly payment.",
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "€29.00"
+      }
+    }
+  },
+  "settings_billing_order_verify_title": "Monatliche Zahlung bestätigen",
+  "settings_billing_order_amount_label": "Jeden Monat",
+  "settings_billing_order_first_label": "Erste Zahlung",
+  "settings_billing_order_action_approve": "Bestätigen",
+  "settings_billing_order_cancel_title": "{plan}-Plan kündigen",
+  "@settings_billing_order_cancel_title": {
+    "description": "Title of the code step when a business cancels its monthly payment.",
+    "placeholders": {
+      "plan": {
+        "type": "String",
+        "example": "Business"
+      }
+    }
+  },
+  "settings_billing_order_ends_label": "Aktiv bis",
   "settings_billing_buy_error_has_plan": "Du hast bereits einen Plan.",
   "settings_billing_buy_error_payment_open": "Eine Zahlung ist bereits unterwegs. Warte ein paar Minuten, bevor du es erneut versuchst.",
   "settings_billing_buy_error_plan_unavailable": "Dieser Plan ist derzeit nicht verfügbar.",
