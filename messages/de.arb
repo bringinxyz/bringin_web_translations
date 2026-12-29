@@ -9198,6 +9198,28 @@
   "settings_billing_order_paused_low_balance": "Zahlung pausiert: Dein Euro-Guthaben war zu niedrig. Zahle Euro ein und setze sie dann fort. Die nächste Zahlung ziehen wir am üblichen Tag ein.",
   "settings_billing_order_paused": "Zahlung pausiert. Setze sie fort, um deinen Plan zu behalten. Die nächste Zahlung ziehen wir am üblichen Tag ein.",
   "settings_billing_order_action_resume": "Zahlung fortsetzen",
+  "settings_billing_order_missed_low_balance": "Wir konnten {amount} nicht einziehen: Dein Euro-Guthaben war zu niedrig. Zahle Euro ein und bezahle den Betrag dann. Danach läuft deine monatliche Zahlung weiter.",
+  "@settings_billing_order_missed_low_balance": {
+    "description": "A business's monthly payment is paused after a low balance; a button to pay the missed amount follows.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€29.00"
+      }
+    }
+  },
+  "settings_billing_order_missed": "Wir konnten {amount} nicht einziehen. Bezahle den Betrag, damit deine monatliche Zahlung weiterläuft.",
+  "@settings_billing_order_missed": {
+    "description": "As settings_billing_order_missed_low_balance, for any other reason.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "€29.00"
+      }
+    }
+  },
+  "settings_billing_order_missed_title": "Ausstehende Zahlung bestätigen",
+  "settings_billing_order_period_label": "Zeitraum",
   "settings_billing_order_consent": "Bringin darf {price} jeden Monat von meinem Euro-Guthaben einziehen, bis ich kündige.",
   "@settings_billing_order_consent": {
     "description": "Checkbox a business ticks before approving its monthly payment.",
