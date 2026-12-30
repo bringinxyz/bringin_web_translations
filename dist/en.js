@@ -5042,7 +5042,7 @@ const messages = Object.freeze({
   "usdc_status_unclear_note": "Don’t send it again until this page tells you what happened.",
   "usdc_status_success": "Arrived",
   "usdc_status_failed_title": "The payment did not go through",
-  "usdc_status_failed_reason": "Nothing left your wallet. You can try again.",
+  "usdc_status_failed_reason": "Your USDC is in your wallet. You can send it again.",
   "usdc_status_row_reference": "Reference",
   "usdc_status_row_transaction": "Transaction",
   "usdc_status_view_transaction": "View transaction",

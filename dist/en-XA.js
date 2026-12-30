@@ -5042,7 +5042,7 @@ const messages = Object.freeze({
   "usdc_status_unclear_note": "[Ðöñ’ţ šéñð îţ åĝåîñ ûñţîļ ţĥîš þåĝé ţéļļš ýöû ŵĥåţ ĥåþþéñéð. ·····················]",
   "usdc_status_success": "[Åŕŕîṽéð ···]",
   "usdc_status_failed_title": "[Ţĥé þåýɱéñţ ðîð ñöţ ĝö ţĥŕöûĝĥ ···········]",
-  "usdc_status_failed_reason": "[Ñöţĥîñĝ ļéƒţ ýöûŕ ŵåļļéţ. Ýöû çåñ ţŕý åĝåîñ. ················]",
+  "usdc_status_failed_reason": "[Ýöûŕ ÛŠÐÇ îš îñ ýöûŕ ŵåļļéţ. Ýöû çåñ šéñð îţ åĝåîñ. ··················]",
   "usdc_status_row_reference": "[Ŕéƒéŕéñçé ····]",
   "usdc_status_row_transaction": "[Ţŕåñšåçţîöñ ····]",
   "usdc_status_view_transaction": "[Ṽîéŵ ţŕåñšåçţîöñ ······]",

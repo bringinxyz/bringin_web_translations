@@ -5042,7 +5042,7 @@ declare const messages: {
   readonly "usdc_status_unclear_note": "Don’t send it again until this page tells you what happened."
   readonly "usdc_status_success": "Arrived"
   readonly "usdc_status_failed_title": "The payment did not go through"
-  readonly "usdc_status_failed_reason": "Nothing left your wallet. You can try again."
+  readonly "usdc_status_failed_reason": "Your USDC is in your wallet. You can send it again."
   readonly "usdc_status_row_reference": "Reference"
   readonly "usdc_status_row_transaction": "Transaction"
   readonly "usdc_status_view_transaction": "View transaction"
