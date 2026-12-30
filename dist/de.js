@@ -1201,6 +1201,8 @@ const messages = Object.freeze({
   "transaction_detail_explanation_title": "Warum du das erhalten hast",
   "transaction_detail_declined_title": "Diese Zahlung wurde abgelehnt",
   "transaction_detail_failed_title": "Diese Transaktion ist fehlgeschlagen",
+  "transaction_detail_retry_description": "Diese Überweisung hat nicht geklappt. Du kannst es erneut versuchen, dann senden wir sie als Standardüberweisung. Sie kommt normalerweise innerhalb von 1 Werktag an.",
+  "transaction_detail_retry_unavailable": "Diese Zahlung kann nicht noch einmal gesendet werden. Den aktuellen Stand findest du in deinen Transaktionen.",
   "transaction_detail_lightning_address_label": "Lightning-Adresse",
   "transaction_detail_lightning_address_copy": "Lightning-Adresse",
   "transaction_detail_usdc_address_label": "USDC-Adresse",

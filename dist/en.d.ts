@@ -1201,6 +1201,8 @@ declare const messages: {
   readonly "transaction_detail_explanation_title": "Why you received this"
   readonly "transaction_detail_declined_title": "This payment was declined"
   readonly "transaction_detail_failed_title": "This transaction failed"
+  readonly "transaction_detail_retry_description": "This bank transfer didn’t go through. You can try again and we’ll send it as a standard bank transfer. It usually arrives within 1 business day."
+  readonly "transaction_detail_retry_unavailable": "This payment can’t be tried again. Check your transactions to see its latest status."
   readonly "transaction_detail_lightning_address_label": "Lightning address"
   readonly "transaction_detail_lightning_address_copy": "Lightning address"
   readonly "transaction_detail_usdc_address_label": "USDC address"
