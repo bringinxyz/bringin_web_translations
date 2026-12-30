@@ -1201,6 +1201,8 @@ const messages = Object.freeze({
   "transaction_detail_explanation_title": "Why you received this",
   "transaction_detail_declined_title": "This payment was declined",
   "transaction_detail_failed_title": "This transaction failed",
+  "transaction_detail_retry_description": "This bank transfer didn’t go through. You can try again and we’ll send it as a standard bank transfer. It usually arrives within 1 business day.",
+  "transaction_detail_retry_unavailable": "This payment can’t be tried again. Check your transactions to see its latest status.",
   "transaction_detail_lightning_address_label": "Lightning address",
   "transaction_detail_lightning_address_copy": "Lightning address",
   "transaction_detail_usdc_address_label": "USDC address",

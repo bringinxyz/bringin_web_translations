@@ -1201,6 +1201,8 @@ const messages = Object.freeze({
   "transaction_detail_explanation_title": "[Ŵĥý ýöû ŕéçéîṽéð ţĥîš ········]",
   "transaction_detail_declined_title": "[Ţĥîš þåýɱéñţ ŵåš ðéçļîñéð ·········]",
   "transaction_detail_failed_title": "[Ţĥîš ţŕåñšåçţîöñ ƒåîļéð ·········]",
+  "transaction_detail_retry_description": "[Ţĥîš ƀåñķ ţŕåñšƒéŕ ðîðñ’ţ ĝö ţĥŕöûĝĥ. Ýöû çåñ ţŕý åĝåîñ åñð ŵé’ļļ šéñð îţ åš å šţåñðåŕð ƀåñķ ţŕåñšƒéŕ. Îţ ûšûåļļý åŕŕîṽéš ŵîţĥîñ 1 ƀûšîñéšš ðåý. ···················································]",
+  "transaction_detail_retry_unavailable": "[Ţĥîš þåýɱéñţ çåñ’ţ ƀé ţŕîéð åĝåîñ. Çĥéçķ ýöûŕ ţŕåñšåçţîöñš ţö šéé îţš ļåţéšţ šţåţûš. ······························]",
   "transaction_detail_lightning_address_label": "[Ļîĝĥţñîñĝ åððŕéšš ······]",
   "transaction_detail_lightning_address_copy": "[Ļîĝĥţñîñĝ åððŕéšš ······]",
   "transaction_detail_usdc_address_label": "[ÛŠÐÇ åððŕéšš ·····]",
