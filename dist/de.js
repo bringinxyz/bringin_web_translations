@@ -4986,9 +4986,9 @@ const messages = Object.freeze({
   "usdc_enable_point_balance": "Egal, über welches Netzwerk du bezahlt wirst: Alles landet in einem Guthaben.",
   "usdc_enable_point_costs": "Bringin zahlt die Netzwerkkosten.",
   "usdc_enable_point_control": "Nur du kannst es senden. Deine Wiederherstellungsphrase stellt auch dein USDC wieder her.",
-  "usdc_enable_note": "Du bestätigst zweimal: einmal, um deine Adresse zu erstellen, und einmal, damit Bringin USDC aus anderen Netzwerken in dein Guthaben holen darf. Bringin kann es nirgendwo anders hinsenden.",
+  "usdc_enable_note": "Du bestätigst dreimal: um deine Adresse zu erstellen, damit Bringin USDC aus anderen Netzwerken in dein Guthaben holen darf, und um zu bestätigen, dass die Adresse dir gehört. Bringin kann es nirgendwo anders hinsenden.",
   "usdc_enable_action": "USDC hinzufügen",
-  "usdc_enable_sign_note": "Bestätige zweimal mit deinem Wallet-Passkey.",
+  "usdc_enable_sign_note": "Bestätige dreimal mit deinem Wallet-Passkey.",
   "usdc_receive_meta_title": "USDC empfangen · Bringin",
   "usdc_receive_title": "USDC empfangen",
   "usdc_receive_qr_aria_label": "QR-Code deiner USDC-Adresse",
@@ -5078,8 +5078,8 @@ const messages = Object.freeze({
   "usdc_sell_processing_note": "Die Euro kommen meist in wenigen Minuten an. Du kannst diese Seite verlassen.",
   "usdc_tx_sold": "Verkauft",
   "usdc_details_meta_title": "Details zur USDC-Wallet · Bringin",
-  "usdc_verify_lead": "Bestätige, dass diese Wallet deinem Unternehmen gehört. Die EU-Travel-Rule verlangt das einmal, bevor {threshold} € oder mehr zwischen ihr und deinem Euro-Konto fließen.",
-  "usdc_verify_done_message": "Du kannst jetzt {threshold} € oder mehr auf einmal kaufen und verkaufen.",
+  "usdc_verify_lead": "Bestätige, dass diese Wallet deinem Unternehmen gehört. Das machst du einmal, für die EU-Travel-Rule.",
+  "usdc_verify_done_message": "Du kannst jetzt USDC in diese Wallet kaufen und auf dein Euro-Konto verkaufen.",
   "usdc_verify_signature_scope": "Diese Signatur beweist nur, dass die Wallet dir gehört. Sie kann keine USDC bewegen und nichts anderes freigeben."
 })
 
