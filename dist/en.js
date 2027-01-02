@@ -5025,9 +5025,9 @@ const messages = Object.freeze({
   "usdc_enable_point_balance": "Whatever network you are paid on, it lands in one balance.",
   "usdc_enable_point_costs": "Bringin pays the network costs.",
   "usdc_enable_point_control": "Only you can send it. Your recovery phrase also restores your USDC.",
-  "usdc_enable_note": "You approve twice: once to create your address, and once to let Bringin move USDC from other networks into your balance. Bringin can’t send it anywhere else.",
+  "usdc_enable_note": "You approve three times: to create your address, to let Bringin move USDC from other networks into your balance, and to confirm the address is yours. Bringin can’t send it anywhere else.",
   "usdc_enable_action": "Add USDC",
-  "usdc_enable_sign_note": "Approve twice with your wallet passkey.",
+  "usdc_enable_sign_note": "Approve three times with your wallet passkey.",
   "usdc_receive_meta_title": "Receive USDC · Bringin",
   "usdc_receive_title": "Receive USDC",
   "usdc_receive_qr_aria_label": "QR code of your USDC address",
@@ -5117,8 +5117,8 @@ const messages = Object.freeze({
   "usdc_sell_processing_note": "The euros usually land within a few minutes. You can leave this page.",
   "usdc_tx_sold": "Sold",
   "usdc_details_meta_title": "USDC wallet details · Bringin",
-  "usdc_verify_lead": "Confirm this wallet belongs to your business. The EU Travel Rule asks for this once before €{threshold} or more moves between it and your Euro account.",
-  "usdc_verify_done_message": "You can now buy and sell €{threshold} or more at a time.",
+  "usdc_verify_lead": "Confirm this wallet belongs to your business. You do this once, for the EU Travel Rule.",
+  "usdc_verify_done_message": "You can now buy USDC to this wallet and sell it to your Euro account.",
   "usdc_verify_signature_scope": "This signature only proves the wallet is yours. It can’t move USDC or approve anything else."
 })
 
